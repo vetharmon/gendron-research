@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "count": 699,
+ "count": 706,
  "entries": [
   {
    "date": "",
@@ -8389,6 +8389,90 @@
    "baptism": "",
    "place": "",
    "tier": ""
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C189",
+   "name": "Remi Gabriel GENDREAU",
+   "researcher": "Chat",
+   "source": "https://github.com/vetharmon/gendron-research/pull/290 ; https://www.genealogiequebec.com/Membership/LAFRANCE/acte/5731209 ; https://www.genealogiequebec.com/Membership/LAFRANCE/img/acte/13400962",
+   "action": "Reconcile PR290’s already published audit with C189’s current source labels, narrative and next target; preserve dated history and unresolved witness readings.",
+   "outcome": "Reconciled the active C189 labels, narrative and next target with the already published PR290 audit. The 8 July 1816 parental marriage now carries its reported original-image transcription status, explicitly attributed to PR290; earlier index-only/unread reports remain dated history. Corrected the C025 baptism and burial labels to name the child Jean Baptiste, not his mother. The 15 November 1851-marriage summary identified the first witness as the groom’s father, while PR290 publishes an uncertain Saucer surname and blacksmith occupation without a father label; the discrepancy remains unresolved because the exact image was not recovered for an independent check. Every published French and English transcription is retained unchanged. Next: parent-linked birth/baptism records for the specific 1844 Émilie/Hennessey bride or 1851 Jean Baptiste/Laughlin groom. No new original read, no proved Montréal-family bridge, and C189 Needs work unchanged.",
+   "baptism": "1826-10-02",
+   "place": "Iberville (St-Athanase-de-Bleury)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C010 / C212",
+   "name": "Pierre GENDRON / Narcisse GENDRON",
+   "researcher": "Chat",
+   "source": "New original 1880 Westville Louis Laduke household, still an unconfirmed collateral comparison — https://archive.org/details/10thcensus0834unit/page/n387/mode/1up ; https://archive.org/download/10thcensus0834unit/page/n387.jpg",
+   "action": "Visually inspect IA 10thcensus0834unit/n387 and abstract all six people in selected nominal columns; a second reader independently checked the header, left and right selected crops.",
+   "outcome": "16 June 1880, Westville ED 96, p. 13/stamped 749, dwelling 107/family 110: Louis 70; Mary 64 Wife; Robert 26 Son, Laborer; Mary 25 Daughter in law; Silas 9 Grandson; John 10 Son. Louis and Mary 64 Canada/Canada/Canada; Robert and Mary 25 New York/Canada/Canada; Silas and John New York/New York/New York. The John label/birthplace inconsistency remains literal. No maiden name or Catherine Gendron parentage link, and no Pierre/Narcisse. Ages conflict with compiled 1803 and original 1850 age 43. Grades unchanged. Original schedule through digitized microfilm. Complete selected nominal group, not every census column. The family identity is unproved; no original-based elimination.",
+   "baptism": "",
+   "place": "",
+   "tier": ""
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C010 / C212",
+   "name": "Pierre GENDRON / Narcisse GENDRON",
+   "researcher": "Chat",
+   "source": "Two derivative cemetery locators for later original records — https://nnytombstoneproject.net/franklin/burke/ridgeway/miles_angeline.htm ; https://www.ksgenweb.org/KSWabaunsee/cemeteries/MissionView.html",
+   "action": "Read public Ridgeway and Mission View cemetery inscription transcriptions and distinguish them from uninspected original images.",
+   "outcome": "Ridgeway transcription names Angeline wife of John D. Miles 1832–1900 and daughter Prudence Morgan 1870–1932; Mission View gives Lewis M. LaDuke 1842–1924. These sharpen maiden-name/parentage record targets but do not identify either person with the compiled Catherine Gendron/Louis Leduc children. No spouse relationships inferred from nearby LaDuke graves. Volunteer transcriptions only. Stone images and original death/parentage records unread; Angeline 1832 differs from compiled 1833.",
+   "baptism": "",
+   "place": "",
+   "tier": ""
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C057",
+   "name": "Pierre GENDRON",
+   "researcher": "Chat",
+   "source": "Official Assemblée nationale archival directory; ArchivHisto notary table; bounded public web searches — https://www.bibliotheque.assnat.qc.ca/fr/chercher/outils-de-recherche/repertoire-des-fonds-d-archives-de-parlementaires-quebecois/2010-repertoire-des-fonds-d-archives-de-parlementaires-quebecois-lettres-j-l ; https://archiv-histo.com/assets/plugins/kcf/files/TABLEAUX-NOTAIRES/2024%20-%20Liste%20alphab%C3%A9tique%20des%20notaires%20%281634-1899%29.pdf",
+   "action": "Test distinct public metadata and holding routes for Ovide Le Blanc minutes 2556 (15 March 1833), 2839 (9 January 1834) and 6428 (21 June 1841); exact queries preserved in bounded_query_manifest.json.",
+   "outcome": "Official directory lists BAnQ Montréal CN607,S29 (1822–1842), 4.65 metres, and BAnQ Estrie ZA61 Beauharnois notarial holding. ArchivHisto distinguishes the earlier period from a later 1842–1870 burned minute book. No readable copy of the three acts was recovered in the bounded results. Do not infer destruction of the 1833–1841 acts or absence of a record. The municipal-book seller and inspector remain unassigned. No BAnQ image route, authentication barrier or challenge was retried.",
+   "baptism": "1819-11-18",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C057",
+   "name": "Pierre GENDRON",
+   "researcher": "Chat",
+   "source": "LAC, 1861 Canada East census, reel C-1265, image series 4108671 — https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00103.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00117.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00118.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00131.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00132.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00184.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00186.jpg",
+   "action": "Visually screen all name rows on nominal pp. 47–87: images 103–153 odd, 155/156 duplicate p. 73, 158–184 even; inspect blank p.88 at image 186. Read selected Pierre rows and associated continuations at images 118/132.",
+   "outcome": "Two Pierre Gendron entries found: p. 54 line 43, blacksmith, 39, m, uncertain outside-bounds [Villg?] Beauh[?], blank sex and family-residency cells; p. 61 line 5, farmer, 55, with Judith Lalonde, 46. The subdivision continuation heading includes Rivière Saint-Louis. Neither entry names parents or identifies the 1851 occupant or C057. The age-55 discrepancy is qualified, not a categorical rejection. This is not a whole-parish or Canada-wide negative.",
+   "baptism": "1819-11-18",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C057",
+   "name": "Pierre GENDRON",
+   "researcher": "Chat",
+   "source": "LAC, 1861 Beauharnois village p. 7 lines 10–12 and associated business continuation; prior verified 1857 M25 marriage in source-003 — https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00018.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00019.jpg",
+   "action": "Read Pierre/Philomène/Louis N. personal fields and saddlery continuation; compare distinctive name pair with the already-inspected marriage without reopening its access route.",
+   "outcome": "Pierre, 30, saddler; Philomène Secours, 21; Louis N. Gendron, 1. Wooden house, two storeys, two families; continuation describes a saddler business and 50 harnesses. The prior 1857 marriage names deceased Pierre Gendron and Thérèse Tessier as the groom’s parents. The distinctive pair supplies comparison evidence, but no original connects this saddler to the 1851 farmer. C057 remains Needs work; 40 arpents remains occupied area, not title of ownership.",
+   "baptism": "1819-11-18",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C057",
+   "name": "Pierre GENDRON",
+   "researcher": "Chat",
+   "source": "New 1861 Beauharnois village original, p. 17; existing published C049 original readings, M30 act 13401052 and B181 act 6103706 — https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00038.jpg ; https://data2.collectionscanada.gc.ca/1861/jpg/4108671_00039.jpg ; https://www.genealogiequebec.com/Membership/LAFRANCE/acte/13401052 ; https://www.genealogiequebec.com/Membership/LAFRANCE/acte/6103706",
+   "action": "Compare new census names, ages and carriage business with the already-published parent-naming marriage and Félix baptism; independently read the C049 source text locally. No restricted original was reopened.",
+   "outcome": "1861 Pierre Gendron, voiturier, 37, Angèle Boyer, 28, and Félix, 2, strongly compare with C049: the corrected marriage date is 16 November 1847, Pierre forgeron, son of Joseph Gendron and deceased Marie Anne Guy, with Angélique Boyer; Félix was born and baptized 20 November 1859, son of Pierre carrossier and Angélique. Preserve the census age 37, despite expected 42 for C049. The former 26 November marriage date is superseded. The 1847 blacksmith trade gives a specific test for a possible duplicate of the unassigned 1861 blacksmith, but does not prove that link or identify the 1851 farmer/C057.",
+   "baptism": "1819-11-18",
+   "place": "Châteauguay",
+   "tier": "none"
   }
  ]
 }
