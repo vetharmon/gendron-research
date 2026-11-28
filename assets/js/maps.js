@@ -5,7 +5,7 @@
 (function () {
   if (!window.L) return;
   var base = window.GG_BASE || "";
-  var MERGE = { "Sorel-Tracy": "Sorel", "L'Acadie, Saint-Jean-sur-Richelieu": "L'Acadie" };
+  var MERGE = { "Sorel-Tracy": "Sorel", "L'Acadie, Saint-Jean-sur-Richelieu": "L'Acadie", "St. Clément, Beauharnois": "Beauharnois" };
   function canon(p) { return MERGE[p] || p; }
 
   function fetchJSON(path) {

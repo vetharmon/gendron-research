@@ -1,6 +1,6 @@
 # Suzanne’s family records and the closed Île-d’Orléans comparison
 
-Research continuation, 28 November 2026. Candidate assessments are unchanged: **25 remain Needs work**. This update adds fuller collateral evidence for [Pierre C010](../candidates/c010/) and [Narcisse C212](../candidates/c212/), reconciles an already resolved namesake comparison for [Jean Baptiste C006](../candidates/c006/), and brings [Théophile C184](../candidates/c184/)’s summaries into agreement with the newly published original audit.
+Research continuation, 28 November 2026. Candidate assessments are unchanged: **25 remain Needs work**. This update adds fuller collateral evidence for [Pierre C010](https://vetharmon.github.io/gendron-research/candidates/c010/) and [Narcisse C212](https://vetharmon.github.io/gendron-research/candidates/c212/), reconciles an already resolved namesake comparison for [Jean Baptiste C006](https://vetharmon.github.io/gendron-research/candidates/c006/), and brings [Théophile C184](https://vetharmon.github.io/gendron-research/candidates/c184/)’s summaries into agreement with the newly published original audit.
 
 ## Two complete Suzanne Gendron acts
 

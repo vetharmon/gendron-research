@@ -1,6 +1,6 @@
 # C266: a probable 1851 family appearance — 28 November 2026
 
-[C266 Joseph Gendron](../candidates/c266/) moves from **Needs work to Likely eliminated**. The change applies an explicit brother-witness identification in a previously saved original to the candidate whose page had continued to say no later record was known.
+[C266 Joseph Gendron](https://vetharmon.github.io/gendron-research/candidates/c266/) moves from **Needs work to Likely eliminated**. The change applies an explicit brother-witness identification in a previously saved original to the candidate whose page had continued to say no later record was known.
 
 ## Evidence
 

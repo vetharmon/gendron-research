@@ -1,10 +1,9 @@
 # Gendron · Gendreau Research Atlas
 
-Jekyll/GitHub Pages site documenting 281 Gendron/Gendreau candidate records as of 21 November 2026. Source images are **not hosted in this repository**; the candidate pages link externally to the record providers where direct URLs were preserved in the research register.
+Jekyll/GitHub Pages site documenting 281 Gendron/Gendreau candidate records with current assessments maintained in the candidate metadata. Source images are **not hosted in this repository**; the candidate pages link externally to the record providers where direct URLs were preserved in the research register.
 
 - 280 distinct candidates and one duplicate index entry (C270, cross-referencing C200)
-- 220 eliminated (including C154, a corrected surname); 26 likely eliminated; 6 possible eliminations
-- 27 candidates needing work
+- Current evidence-tier counts are calculated from candidate metadata on the [About page](https://vetharmon.github.io/gendron-research/about/) and homepage.
 - C127 proposed identity
 - 30 François-name entries, available with the **François only** checkbox
 
