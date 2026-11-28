@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "count": 692,
+ "count": 699,
  "entries": [
   {
    "date": "",
@@ -8305,6 +8305,90 @@
    "baptism": "1826-05-21",
    "place": "Iberville (St-Athanase-de-Bleury)",
    "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C057",
+   "name": "Pierre GENDRON",
+   "researcher": "Chat",
+   "source": "LAC, 1851 Canada East census, Beauharnois district 1, St-Clément subdistrict 10, reel C-1112, pp.63–65; images e002296500–502 — https://data2.collectionscanada.gc.ca/e/e092/e002296500.jpg ; https://data2.collectionscanada.gc.ca/e/e092/e002296501.jpg ; https://data2.collectionscanada.gc.ca/e/e092/e002296502.jpg",
+   "action": "Locate the original through the official agricultural-image crosswalk; visually read personal p.63 line 50 and p.64 continuation, then inspect the next nominal page.",
+   "outcome": "The preceding head is Jean Bte Léger fils, age 32, with Louise Hébert 27 and François 4, Antoine 2, Sophie 1; the former Lefebvre/Lucie reading is superseded. Pierre Gendron 30, cultivateur, Canada-born and Catholic by ditto, has a separate line 50 wooden-house / one-storey / one-family entry. Column 9 ‘Marié ou non marié’ and the male resident-family-member column each contain a tick. The next nominal page begins Charles Faubert. Do not infer a named wife, widowhood or an absent wife. Pierre is not shown as a lodger in the preceding household; his parents remain unnamed. C057 stays Needs work.",
+   "baptism": "1819-11-18",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C057",
+   "name": "Pierre GENDRON",
+   "researcher": "Chat",
+   "source": "LAC, 1851 St-Clément agricultural census, p.131 row 8 and continuation pp.132–133 left; e002296568–570; comparison p.149 e002296586 — https://data2.collectionscanada.gc.ca/e/e092/e002296568.jpg ; https://data2.collectionscanada.gc.ca/e/e092/e002296569.jpg ; https://data2.collectionscanada.gc.ca/e/e092/e002296570.jpg ; https://data2.collectionscanada.gc.ca/e/e092/e002296586.jpg",
+   "action": "Read the named agricultural row and all continuation fields; compare preceding occupants with the personal return.",
+   "outcome": "The nominal-to-agricultural correlation is strong but inferential: preceding occupants recur in order, with Alexis Hébert on two agricultural lines. Agricultural Pierre row 8: north-side Rivière Saint-Louis heading by ditto; ‘lot’ with no cadastral lot number; 40 arpents occupied, 28 cultivated. The overwritten harvested-area value is probably 16 but remains uncertain. Other fields are preserved in full French/English abstract. This is a holding-level lead, not parentage. The two other Pierre entries at p.149 rows 39–40 were screened only and not merged. No grade change.",
+   "baptism": "1819-11-18",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C143 / C178",
+   "name": "Joseph GENDRON / Thomas GENDRON",
+   "researcher": "Chat",
+   "source": "1861 Saint-Hugues census, C-1263, printed p. 130/manuscript p. 6, rows 9–15 — https://data2.collectionscanada.gc.ca/1861/jpg/4108658_00281.jpg ; https://github.com/vetharmon/gendron-research/pull/274",
+   "action": "Resolve the conflicting Saint-Hugues source readings against the original and retain the dated audit history.",
+   "outcome": "Two fresh independent readings confirm Jacques Gendron 61 M married, Louise Chartier 46 F married, Lucie 14 F, Pierre 12 M, Cles. 8 M, Albina 7 F and Jacques 3 M. Ages are next birthday. All are Lower Canada-born and Roman Catholic by ditto; occupations are blank. Cles. remains abbreviated. The current source text replaces PR274’s Prosper/Cloutier and child-field errors, with the superseded audit identified in provenance. Complete selected French/English supplied. The nine existing C178 Sheet source rows were reconciled with the already published audit while preserving its other texts and qualifications. No later identity or status change for either son.",
+   "baptism": "",
+   "place": "",
+   "tier": ""
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C143",
+   "name": "Joseph GENDRON",
+   "researcher": "Chat",
+   "source": "1880 United States census, Stevens Point Fourth Ward, ED 145, manuscript p. 41, rows 8–12 — https://archive.org/details/populationsc18801442unit/page/n718/mode/1up",
+   "action": "Locate and read an independent 1880 original for the Wisconsin family comparison.",
+   "outcome": "New selected group: Joseph 50, surname partly obscured; Lisette/Elizett? 60, wife; Mary 14, daughter; Louis?, married son and drayman, age unread; granddaughter 6, name obscured. Family number changes to 200 at the son’s row. Joseph and his parents are Canada-born; the granddaughter and her parents are Wisconsin-born. Names, age progression and locality support a possible continuation of the 1870 Bergen group, but earlier census continuity, the directory comparison and identity with C143 remain unproved. All 20 Fourth Ward pages, manuscript 22–41 / IA n699–n718, were visually screened; the positive household received two-reader checks. No broader absence claim or status change.",
+   "baptism": "1824-08-22",
+   "place": "St-François-de-la-Rivière-du-Sud (St-François-de-Sales)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C010 / C212",
+   "name": "Pierre GENDRON / Narcisse GENDRON",
+   "researcher": "Chat",
+   "source": "Catherine Gendron collateral branch: two complete typed acts — https://heritage.canadiana.ca/view/oocihm.lac_reel_c2889/521 ; https://heritage.canadiana.ca/view/oocihm.lac_reel_c2889/554",
+   "action": "Visually read the complete 21 September 1830 Catherine Gendron/Louis Leduc marriage and 7 August 1831 Domitilde baptism; save full FR/EN text. Root independently checked both selected acts.",
+   "outcome": "Catherine explicitly daughter of Ignace Gendron/Josephte Gendron; Ignace father and Joachim uncle are explicit witnesses. Pierre Leduc and Pierre Bélair have groom-side roles, not candidate identities. Domitilde born 6 August, baptized 7 August 1831; Pierre Gendron godfather has no stated relationship. Neither act securely identifies C010 or C212. Grades unchanged. Archival typed copies, not newly read underlying parish manuscripts. Images were previously cached, while the complete selected-act visual readings are new in continuation6.",
+   "baptism": "",
+   "place": "",
+   "tier": ""
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C010 / C212",
+   "name": "Pierre GENDRON / Narcisse GENDRON",
+   "researcher": "Chat",
+   "source": "New 1850 Fort Covington original census comparison for the Catherine/Leduc branch — https://archive.org/details/populationschedu0520unix/page/n398/mode/1up ; https://archive.org/download/populationschedu0520unix/page/n398.jpg",
+   "action": "Retrieve the public Internet Archive Franklin/Fulton census reel; inspect county/title and selected original schedule. Read lines 32–39, dwelling 1320/family 1352, on leaf n398; root independently checked header and group.",
+   "outcome": "6 August 1850: Lewis [Ludon?] 43, Catharine 34, Angeline 17, Anna 10, Lewis 8, Catharine 6, [Ossian?] 4, Alexander 2. First six Canada East, last two New York. Names and ages supply a substantial comparison with the compiled Catherine Gendron/Louis Leduc children, but surname, adult age and child birthplace discrepancies remain. No Pierre/Narcisse in this group and no explicit kinship. Identity unconfirmed; grades unchanged. Selected nominal columns 1–9 only. No relationship inferred from the dwelling/family number. The written occupation ditto is retained rather than silently expanded.",
+   "baptism": "",
+   "place": "",
+   "tier": ""
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C010 / C212",
+   "name": "Pierre GENDRON / Narcisse GENDRON",
+   "researcher": "Chat",
+   "source": "New compiled U.S. collateral-family targets, not verified migration — https://gw.geneanet.org/monartque?lang=en&n=gendron&p=catherine ; https://gw.geneanet.org/monartque?lang=en&n=leduc+dit+laduke&p=louis ; https://gw.geneanet.org/monartque?lang=en&n=laduke+leduc&p=lewis+marvin ; https://gw.geneanet.org/monartque?lang=en&n=laduke+leduc&p=catherine ; https://gw.geneanet.org/monartque?lang=en&n=laduke+leduc&p=amable",
+   "action": "Read public Catherine Gendron, Louis Leduc dit Laduke and selected child profiles to identify concrete later record locations.",
+   "outcome": "Compiled births at Fort Covington: Lewis Marvin 20 March 1842, Catherine 8 February 1844, Amable 1 July 1852. Compiled Catherine Gendron death 1857–1860 Franklin County; Angeline death 1900 and Ridgeway Cemetery Burke; Lewis Marvin later Eskridge Kansas/Mission View Cemetery. Originals of these U.S. events remain unread. The new 1850 schedule is only an unconfirmed comparison. Public user-contributed compiled profiles. Preserve April/after-October Catherine birth wording, June/July Louis birth variants and the groom's mother's Deschamps/Énaud dit Champagne conflict.",
+   "baptism": "",
+   "place": "",
+   "tier": ""
   }
  ]
 }
