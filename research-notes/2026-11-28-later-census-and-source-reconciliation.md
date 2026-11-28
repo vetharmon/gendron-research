@@ -23,7 +23,7 @@ The 1851 farmer who occupied **40 arpents north of Rivière Saint-Louis** remain
 
 The Le Blanc notarial search now has more precise archival locations. The official directory lists the **1822–1842 series CN607,S29 at BAnQ Montréal** and an additional Beauharnois notarial holding, **ZA61**, at BAnQ Estrie. These are catalogue locators. Minutes **2556 of 15 March 1833**, **2839 of 9 January 1834** and **6428 of 21 June 1841** remain unread. Their different Pierre roles have not been joined as one person.
 
-Sources and full selected texts: [C057 dossier](../candidates/c057/), [C049 marriage](../candidates/c049/#document-act-13401052), [Félix baptism](../candidates/c049/#document-act-6103706), [official archival directory](https://www.bibliotheque.assnat.qc.ca/fr/chercher/outils-de-recherche/repertoire-des-fonds-d-archives-de-parlementaires-quebecois/2010-repertoire-des-fonds-d-archives-de-parlementaires-quebecois-lettres-j-l).
+Sources and full selected texts: [C057 dossier](https://vetharmon.github.io/gendron-research/candidates/c057/), [C049 marriage](https://vetharmon.github.io/gendron-research/candidates/c049/#document-act-13401052), [Félix baptism](https://vetharmon.github.io/gendron-research/candidates/c049/#document-act-6103706), [official archival directory](https://www.bibliotheque.assnat.qc.ca/fr/chercher/outils-de-recherche/repertoire-des-fonds-d-archives-de-parlementaires-quebecois/2010-repertoire-des-fonds-d-archives-de-parlementaires-quebecois-lettres-j-l).
 
 ## C010 and C212: a new Westville collateral comparison
 
@@ -44,7 +44,7 @@ This household is an **unconfirmed comparison** for the Catherine Gendron / Loui
 
 Two volunteer cemetery transcriptions sharpen future targets: **Angeline, John D. Miles’s wife, 1832–1900**, with daughter **Prudence Morgan, 1870–1932**, at Ridgeway; and **Lewis M. LaDuke, 1842–1924**, at Mission View. Neither gives the parentage needed to establish the proposed family identity. The stone images and original death records were not read. A record naming Robert’s parents, Angeline’s maiden surname or parents, or Lewis M.’s parents would be more informative than another broad surname search.
 
-Sources and full selected texts: [C010 dossier](../candidates/c010/), [C212 dossier](../candidates/c212/), [1880 original](https://archive.org/details/10thcensus0834unit/page/n387/mode/1up), [Ridgeway transcription](https://nnytombstoneproject.net/franklin/burke/ridgeway/miles_angeline.htm), [Mission View transcription](https://www.ksgenweb.org/KSWabaunsee/cemeteries/MissionView.html).
+Sources and full selected texts: [C010 dossier](https://vetharmon.github.io/gendron-research/candidates/c010/), [C212 dossier](https://vetharmon.github.io/gendron-research/candidates/c212/), [1880 original](https://archive.org/details/10thcensus0834unit/page/n387/mode/1up), [Ridgeway transcription](https://nnytombstoneproject.net/franklin/burke/ridgeway/miles_angeline.htm), [Mission View transcription](https://www.ksgenweb.org/KSWabaunsee/cemeteries/MissionView.html).
 
 ## C189: align the narrative with the published audit
 
@@ -54,7 +54,7 @@ The **1851 marriage witness conflict remains unresolved**. The earlier summary c
 
 All **18 published French and English source-text fields** are preserved unchanged. All eleven Sheet source rows are synchronized with the published audit and the new metadata qualifications. The Montréal adults remain unproved siblings of Rémi. The next identifying target is a parent-linked birth or baptism for the specific **1844 Émilie / Hennessey bride** or **1851 Jean Baptiste / Laughlin groom**. C107’s separate Magdeleine discrepancy remains unresolved.
 
-Full source history and current qualification: [C189 dossier](../candidates/c189/).
+Full source history and current qualification: [C189 dossier](https://vetharmon.github.io/gendron-research/candidates/c189/).
 
 ## Research scope and remaining limits
 

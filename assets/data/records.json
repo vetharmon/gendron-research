@@ -1305,12 +1305,7 @@
  "C105": [
   {
    "type": "Baptism",
-   "date": "1822-10-18",
-   "place": "St-Ours"
-  },
-  {
-   "type": "Baptism",
-   "date": "1822-10-18",
+   "date": "1822-10-19",
    "place": "St-Ours"
   },
   {
@@ -1615,12 +1610,12 @@
   {
    "type": "1860 census",
    "date": "1860",
-   "place": "Polk County, Missouri"
+   "place": "Polk Township, St. Clair County, Missouri (approximate county location)"
   },
   {
    "type": "1880 census",
    "date": "1880",
-   "place": "Dallas County, Missouri"
+   "place": "Dallas Township, St. Clair County, Missouri (approximate county location)"
   },
   {
    "type": "Death",
@@ -1691,7 +1686,7 @@
   },
   {
    "type": "Baptism",
-   "date": "1823-12-23",
+   "date": "1823-12-28",
    "place": "Batiscan"
   },
   {

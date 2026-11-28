@@ -1,6 +1,6 @@
 # C181: manual sibling review and possible childhood death — 28 November 2026
 
-[C181 Étienne Gendron](../candidates/c181/) moves from **Needs work to Possible elimination**. The candidate remains possible: no confirmed death or later adult identity is claimed.
+[C181 Étienne Gendron](https://vetharmon.github.io/gendron-research/candidates/c181/) moves from **Needs work to Possible elimination**. The candidate remains possible: no confirmed death or later adult identity is claimed.
 
 ## Positive evidence and unresolved conflicts
 
