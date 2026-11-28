@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "count": 706,
+ "count": 707,
  "entries": [
   {
    "date": "",
@@ -1224,7 +1224,7 @@
    "outcome": "Baptism located — act 4253604, Beauharnois (St-Clément), 1826-04-02.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "",
@@ -1236,7 +1236,7 @@
    "outcome": "No record after his baptism has been connected to him.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "",
@@ -3324,7 +3324,7 @@
    "outcome": "The public log describes M., 18, as a wife, but that relationship has not been established by the recorded initials alone. Recheck the original census columns and the entire E., M., J. and A. group before treating them as a married household. No located Étienne marriage is not a reason to discard a possible sibling group. Parents are Joseph Gendron and Marguerite Daigneau; coordinate with C042.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-16",
@@ -3636,7 +3636,7 @@
    "outcome": "Original 1851 St-Louis-de-Gonzague pp3–4, lines18–21: E Gendron25 male; M Primeau18 female; J Guerin23 male; A Gendron21 female. All marked married. Previous four-Gendron/sibling-group description corrected. Stronger competing identification: Elie C186/Marguerite Primeau and Joachim Guerin/Angelique Gendron. Initials and unstated relationships retained; no identification of Etienne. Assessment unchanged.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-16",
@@ -3828,7 +3828,7 @@
    "outcome": "Reconciled the already-read 1851 original: E. Gendron, 25; M. Primeau, 18; J. Guérin, 23; A. Gendron, 21. Relationships are unstated. This is a competing C186/Primeau family lead, not an established C181 sibling household. Needs work unchanged.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4464,7 +4464,7 @@
    "outcome": "Marguerite Daigneau buried 7 November, died avant-hier (5 November), about 48, widow of Joseph Gendron, formerly cultivateur of this parish. Witnesses François Héneau and Jean-Baptiste Châron. Father's 1 January 1830 burial was already verified. Prioritize guardianship and older siblings for C042/C181 after 1831. These dates do not independently establish either son's survival. Derivative archival copy.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4692,7 +4692,7 @@
    "outcome": "Paul search returned three different men born 1801, 1829 and 1835; no identified C042. Étienne and Monique/Monica searches returned no relevant profile. Bounded compiled-profile negatives only; no conclusion about survival or migration.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4740,7 +4740,7 @@
    "outcome": "Julienne, born and baptized 12 March 1836, daughter of Gatien Martin and Catherine Gendron; godfather Benjamin Gendron, godmother Anastasie Martin. This extends the local association after the 1834 guardianship. The godfather's wife, parents and residence are unstated; no independent Michigan bridge.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4788,7 +4788,7 @@
    "outcome": "None of the 23 Gendron entries matched Joseph Gendron and Marguerite Daigneau. Other inventories remain unassigned to this family. An initial malformed form submission was discarded. This is a bounded index negative; the index warns that spellings were not standardized.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4800,7 +4800,7 @@
    "outcome": "Four Gendreau entries, none matching Joseph/Marguerite Daigneau. Truncated Gendr returned zero and did not function as a wider spelling search. No original inventory inspected.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4812,7 +4812,7 @@
    "outcome": "Daigneau returned 37 entries, none with Joseph Gendron. Daigneault, Daignault and Deneau returned zero. Truncated Daign also returned zero and did not provide a broad spelling search. This does not establish absence of an estate file.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4824,7 +4824,7 @@
    "outcome": "The public database covers 1791–1807 and cannot answer the 1830–1834 question. Exact family and catalogue searches did not locate a case; this was not a full guardianship-index search. The appointment or family-council file remains a priority.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4884,7 +4884,7 @@
    "outcome": "Benjamin's household was found on the last inspected page, 160. No convincing Paul or Étienne/Stephen Gendron variant recognized in this segment. Earlier and later Frenchtown pages were not comprehensively read; no township or county absence claim.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4896,7 +4896,7 @@
    "outcome": "No recognizable Paul or Étienne/Stephen Gendron variant in the three inspected pages. No broader census negative or kinship inferred from neighbors.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -4992,7 +4992,7 @@
    "outcome": "Compiled death: 24 February 1888, Saint-Stanislas-de-Kostka; marriage 25 November 1828, Saint-Clément. Original later burial and census not read. Her husband's reported 1885 burial age 96½ conflicts with the profile's 1799 birth. A precise sibling lead, not a proved destination for Paul or Étienne.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5004,7 +5004,7 @@
    "outcome": "Compiled death: 5 November 1910, Saint-Thomas, Lefaivre, Prescott, Ontario, citing the burial register; marriage 21 May 1855 at Saint-Louis-de-Gonzague to Léocadie Bougie. Original unread; a collateral Ontario lead only.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5016,7 +5016,7 @@
    "outcome": "Compiled death: 4 July 1858, Saint-Timothée, Beauharnois; husband Gratien Martin reportedly died there 12 September 1904. Original burial unread. The 1834 marriage parentage and guardianship are verified separately; later destination remains provisional.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5028,7 +5028,7 @@
    "outcome": "Agathe, wife of Alexis Cuillerier/Petit, reportedly died 8 September 1831 at Beauharnois; burial unread. Marguerite married Hercule Levasseur on 13 May 1823 at Beauharnois; children Marguerite and Hercule are listed, but no death or later destination. Compiled leads only.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5304,7 +5304,7 @@
    "outcome": "All 131 frames retrieved/OCR completed without failures. No hit identified a Benjamin Gendron/Marguerite Bourbonnais event, either spouse's burial or another child. Marie/Boursier positives visually checked separately. This is an OCR screen, not a full visual search or proof of migration/death.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5316,7 +5316,7 @@
    "outcome": "Jean-Baptiste born 24 December, son of Étienne Boursier, journalier du lieu, and Marie Gendron; father present. Sponsors François Gendron and Catherine Roy. Sponsor relationship unstated; no assignment to C127 or Marie's brother. Typed archival derivative, not handwritten original.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5328,7 +5328,7 @@
    "outcome": "Jean-Baptiste died 1 January, aged eight days, son of Étienne Boursier and Marie Gendron. Witnesses Pierre Petit and François Hainault. The matching parents and dates identify the infant burial; it says nothing about Paul or Étienne Gendron.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5340,7 +5340,7 @@
    "outcome": "Pierre-Célestin born 26 January, son of Étienne Boursier and Marie Gendron; father present; sponsors Luc Mallet and Josephte Gagné. Extends this couple's local parish trail through January 1839. Marie's parentage and reported 1888 burial still require original marriage/burial comparison.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5352,7 +5352,7 @@
    "outcome": "Gatien Martin40 cultivateur, Catherine Gendron36; Joseph17 cultivateur, Julie16, Emilie13, Pierre11, Marie9, Cadie7, Moïse4, Léonidas2. Ages at next birthday. One wooden house/one family; continuation explicitly Saint-Timothée. Strong correlated household identity, though census does not name Catherine's parents or place Paul/Étienne with her. Adult ages not adjusted to tree dates.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5364,7 +5364,7 @@
    "outcome": "No matching Marie/Étienne household identified; Catherine/Gatien positive recorded separately. Some crops clip initials and pagination is irregular. Reverse/blank images206,208,272 excluded. 204,210, even274–306, and exploratory281/301 returned404; gap jumps p67 to69, so these are not proof of missing census pages. LAC indexed-search requests had403; original image screen supplied actual coverage.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5376,7 +5376,7 @@
    "outcome": "No accessible original burial recovered in this bounded discovery check. Both death dates remain compiled leads. Étienne Bourcier's profile still gives an 1885 burial age of 96½, inconsistent with its 1799 birth; original needed. No repeated blocked FamilySearch/BAnQ challenge attempts.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5388,7 +5388,7 @@
    "outcome": "Compilation gives 15 February 1859, Sainte-Geneviève, Montréal: Joseph Martin with Éléonore Franche-Laframboise; groom's parents Gatien Martin and Catherine Gendron followed by 'S. Tim.' Original marriage unread. Could test Catherine's living/deceased status and witnesses. Maine hosting is not evidence of migration there.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5400,7 +5400,7 @@
    "outcome": "Thémis 1 covers Montréal higher civil cases, 1794–1827, before the target period. The later 1828–1850 block and hearing registers were not searched. The CHRS set begins in 1840; heading and description differ on the ending year but both miss the early 1830s. No relevant court-index negative can be inferred.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5412,7 +5412,7 @@
    "outcome": "Only compiled family profiles or unrelated results; no identifiable guardianship appointment or inventory file located. Not a complete archival court-index search. Catherine's original 1834 marriage remains the direct proof that Benjamin served as guardian.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-21",
@@ -5700,7 +5700,7 @@
    "outcome": "Returned 35, 2, 2, 0, 0, 0, and 0 records respectively. Neither the elder Benjamin nor the reported Benjamin born 1837 and died 1914 appeared under these checked prefixes. Historical obituary locators for Alex, Peter, Joseph, Wallace, and Julia were found and logged separately. These are bounded index results, not proof that a person left Monroe or had no obituary.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5724,7 +5724,7 @@
    "outcome": "Contains Jond added the historical entry Fix, Celestine Jondro to the surname-prefix results. Contains Gend included only the same two Gendron entries; its remaining results had unrelated surnames containing those letters. No additional elder Benjamin, Paul, or reported pre-1839 child was identified.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5736,7 +5736,7 @@
    "outcome": "The first page contained 50 records with A-B surnames, and the index showed seven result pages. Pages 2-7 were not read. This is an incomplete first-name check and must not be reported as a database-wide negative for Benjamin.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5748,7 +5748,7 @@
    "outcome": "Located Fix, Celestine Jondro, age 84, spouse Joseph, death 25 April 1932, obituary published 25 April 1932 in Monroe Evening News. The underlying newspaper original was subsequently obtained and read; it does not name her parents.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5796,7 +5796,7 @@
    "outcome": "The result was an unnamed six-year-old daughter of Joseph Bourbony, published 20 April 1882 in Monroe Democrat. No connection to Benjamin's verified Quebec wife was established. This name-index check does not search every obituary's full text or every mother's maiden name.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5808,7 +5808,7 @@
    "outcome": "Index states age 53, death 14 July 1892, publication 21 July 1892. Parents and spouse are blank. This supplies an exact original-obituary locator; the Monroe Democrat original was not obtained, and identification with Benjamin's son is not established by this index alone.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5820,7 +5820,7 @@
    "outcome": "Index states age 66, death 1 September 1915, publication 9 September 1915; spouse column Ellen and maiden-name column Swop. Parents are blank. The original obituary remains unread; the index does not itself identify his father as Benjamin.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5832,7 +5832,7 @@
    "outcome": "Jondron, Joseph: age 33, died 8 May 1886, publication 13 May 1886. Jondren, Joseph: death displayed as 05/00/1886, publication 2 May 1913, no age or parents. The later publication could be retrospective or an indexing error; neither original was read, so their relationship and membership in Benjamin's family remain unproved.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5844,7 +5844,7 @@
    "outcome": "Index states age 25 and father Moses Johndron; death date is blank, publication 5 July 1894. This is a family-linking index detail within a later generation, but the original was not read and it does not prove the Québec–Michigan Benjamin identity.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5856,7 +5856,7 @@
    "outcome": "Index states death 18 January 1896 and publication 23 January 1896, with age, parents, and spouse blank. No family assignment was made; original obituary unread.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5868,7 +5868,7 @@
    "outcome": "Celestine, 84, a pioneer Berlin Township resident who lived there practically all her life, died that morning at daughter Mrs. W. H. Dansby's Monroe home after living there about two years. Husband Joseph died July 1930. Other surviving daughters: Mrs. Frank Masserant, Mrs. Archie Langton, Mrs. Charles Langton, all Newport; sons Benjamin Fix and Jerome Fix, Newport. Funeral at St. Charles' Catholic Church, Oldport, with Rev. Fr. Alfred Hebert; burial in St. Charles' Cemetery, Oldport. No parents or Quebec birthplace named. Adds original later-life evidence for the Michigan branch without proving the Québec–Michigan Benjamin identity.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5880,7 +5880,7 @@
    "outcome": "One newspaper page returned: The Monroe Evening News, 25 April 1932, page 3. The original was obtained and read. This was a new exact-date search based on the county index, not a repeat of the earlier broad Gendron searches.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5892,7 +5892,7 @@
    "outcome": "Zero pages returned. The archive's current title list does not include Monroe Democrat, the newspaper cited by the obituary index; this does not test the indexed original and must not be treated as proof of no obituary.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5904,7 +5904,7 @@
    "outcome": "Zero pages returned. The archive's current title list does not include Record Commercial, the newspaper cited by the obituary index; the original remains untested.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5916,7 +5916,7 @@
    "outcome": "The list includes The Monroe Evening News but not Monroe Democrat or Record Commercial. Overall collection bounds are 1825-1981, not a claim of continuous coverage for each title. Exact Democrat and Record Commercial index locators require another source for the originals.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5928,7 +5928,7 @@
    "outcome": "The current page says the County Archives are closed for construction in 2026 and obituary research service is currently unavailable. The older obituary-index homepage still describes ordering copies, so use the newer service notice for availability. The public index itself was accessible. No order, purchase, or message was sent.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5940,7 +5940,7 @@
    "outcome": "Both attempts returned HTTP 403. The CMU collection was not searched; this is an access failure, not a negative genealogical result.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5964,7 +5964,7 @@
    "outcome": "HTTP 403 at the site root. No record-level search or certificate inspection was completed; do not report a death-record database negative.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -5976,7 +5976,7 @@
    "outcome": "The profile was not accessible through web retrieval; the public data request returned HTTP 429 and was not repeated. No fresh profile content or cited original was read.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6000,7 +6000,7 @@
    "outcome": "The compilation repeats Chateauguay birth, Joseph Gendron/Marguerite Daigneau parentage, and children Benjamin 1837-1914, Roselle 1834, Margaret 1831-1906. No new original or record-level index proving those cross-border links was found. Direct profile opening returned HTTP 403. Do not treat the compiled children or their dates as verified, or equate Roselle with Angele.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6012,7 +6012,7 @@
    "outcome": "It gives about 1845 Monroe birth, death 8 October 1898, and parents Benjamin Jandreau/Jondro and Victoria or Mary Guillot/Gillett. Its children list contains chronological inconsistencies, and no original death or marriage record was obtained. Retain the date and names only as unverified search leads.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6024,7 +6024,7 @@
    "outcome": "The WikiTree report identifies Jondro-10, born 1847, died 25 April 1932, and an obsolete county obituary link. Henrietta's FamilySearch summary names parents Joseph Fix Jr. and Celestine Jondro. These were navigation leads; the resulting newspaper original independently confirms Celestine's married name, husband, and death date but not her parents.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6036,7 +6036,7 @@
    "outcome": "The linked view returned a JavaScript-required page; an ancestor-summary page was not accessible. No original death certificate or source list was read through this route.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6060,7 +6060,7 @@
    "outcome": "No mother-naming original for the reported older children or source proving the Québec–Michigan Benjamin identity was found. These bounded web checks generated the separately logged county obituary and Celestine leads, not a negative across all historical databases.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6420,7 +6420,7 @@
    "outcome": "The collection heading gives 1897–1952, although a descriptive paragraph says 1921–1952. Records visually inspected include original certificates from 1898, 1906, and 1915 and an official death-certificate transcript from 1917, confirming that earlier years are available. The displayed 4,644,048 is a global count, not a filtered result count. Earlier unsuccessful access attempts did not constitute searches of the records.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6432,7 +6432,7 @@
    "outcome": "One filtered result: Mrs. Celestine Fix, 1932. Her original certificate was visually inspected. This search covers only the stated name and county fields.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6444,7 +6444,7 @@
    "outcome": "Died 25 April 1932 in Monroe city; usual residence Newport. Born 31 July 1847 in Monroe County, aged 84 years, 8 months, 24 days; widow of Joseph Fix. Father Jos. Jondro, born Monroe Co., Mich.; mother Mary Gillett, born Monroe Co., Mich. Informant Mrs. Ida Dansby, Monroe; burial Oldport, 27 April 1932. Death date, spouse, and Dansby context agree with the inspected obituary. Jos. Jondro conflicts with the proposed Benjamin parentage, and the parents' Monroe birthplaces conflict with the census adults' Canadian origins. The record does not establish that the informant was mistaken.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6456,7 +6456,7 @@
    "outcome": "Nine result rows: Margaret Varin, Elizabeth Swop, Peter Jondro, Oliver Jondro, Frederick J. Jondron, Celestine Fix, Camillus Jondro, Rose Morrin, and Ellen Poupard. Original certificates were visually inspected for Margaret, Peter, Ellen, and Celestine. Only metadata was inspected for Rose. Elizabeth, Oliver, Frederick, and Camillus were seen in the result list, but their record descriptions and original images were not inspected; they remain unassessed.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6468,7 +6468,7 @@
    "outcome": "Margaret Varin died 9 November 1906 in Monroe city, fourth ward, at 16 Vine. Born 20 October 1831 in Canada, aged 75 years, 0 months, 19 days. Father Benjamin Jondro, born Canada; mother Margaret Bourbony, born Canada. Widowed nurse, first married at 19, with seven children, four living. Informant Margaret Varin Jr., Monroe; her exact relationship is not explicitly stated. Burial in Monroe and filing both occurred on 12 November 1906. The husband's name is not supplied. Bourbony is the spelling on the certificate.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6480,7 +6480,7 @@
    "outcome": "The exact 20 October 1831 birth date and parents Benjamin and Marguerite Bourbonnais agree with the Québec Marguerite, strongly identifying her with the later Margaret Varin of Monroe. The 1831 marriage names the Québec Benjamin's parents as the late Joseph Gendron and Marguerite Daigneau; the Michigan certificate does not supply that older generation. Margaret's certificate alone does not directly identify her father with the Benjamin/Victoria census adult or resolve the reported 1839 marriage.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6492,7 +6492,7 @@
    "outcome": "Died 25 August 1915 in Monroe city, fourth ward, at 212 Godfrey. Born 22 April 1849 in Michigan, aged 66 years, 4 months, 3 days; married retired farmer. Father Benjamin Jondro, born Canada; mother Victoria Gillett, born Canada. Informant Jerome Jondro, Monroe. Burial and filing occurred on 28 August 1915. The father's surname reads Jondro on the original, although metadata gives Jondor. The birth date fits Peter's age of one in 1850 and twenty-one in 1870; the 1860 age of twelve differs by about one year. This supports the Michigan Benjamin/Victoria family but does not supply Benjamin's parents or prior spouse. The county obituary index's death date of 1 September 1915 conflicts with the certificate; the newspaper original remains unread.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6504,7 +6504,7 @@
    "outcome": "Ellen Poupard, aged 53, born Michigan, married, first married at 15, housewife, Monroe Township. The header gives death on 8 October 1898; the medical section gives 7 October, an internal conflict. Father Thomas Jondro, born Canada; the mother's name and birthplace fields each contain No, leaving her unidentified. Burial at St. Joseph Cemetery, Monroe, on 10 October 1898. This original does not support the compiled Benjamin/Victoria parentage; the compatible age and death date do not establish that relationship.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6516,7 +6516,7 @@
    "outcome": "Metadata gives birth in 1877, death on 2 September 1948, age 71, father Moses Jondro, and mother's given name unknown with surname Sampe. This later-generation woman is not the Roselle born about 1834 being sought. The record does not establish that Roselle's later life or mother.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6528,7 +6528,7 @@
    "outcome": "Two filtered results, both in Wayne County: Benjamin Jondro, 1837–1917, and Benjamin F. Jondro, 1877–1919. The official archival death-certificate transcript for the elder man was visually inspected; only metadata was inspected for the younger man. No alternate Jand* query was completed. These search bounds do not establish that no 1914 death exists elsewhere in the collection.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6540,7 +6540,7 @@
    "outcome": "Died 8 January 1917 in Detroit, Wayne County, at 1422–15th. Born 4 September 1837 in Michigan, aged 79 years, 4 months, 4 days; widowed retired farmer. Father Benj. Jondro, born France; mother Margaret Bourbonnais, born France. Informant Geo. [middle initial unclear, F/T] Jondro, 424 Artillery Ave. Burial place Mt. Olivet; burial date written 1–11 with apparent year 1916, despite the clear January 1917 death and JAN 10 1917 filing stamp. The mother matches the name of the proposed first wife, but both French parental birthplaces conflict with other records. The 1917 death differs from the unverified compiled 1914 date. Matching him to Benjamin, fourteen in the 1850 household, still requires correlation: this birthday would make him thirteen. If accurate for that son, the Michigan birth suggests migration by September 1837; it does not prove an immigration date or the father's presence at the birth.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6552,7 +6552,7 @@
    "outcome": "Benjamin F. Jondro, born 1877, died 2 October 1919, aged 42, in Detroit, Wayne County; indexed father Benjamin F. Jondro. This is a different generation from the man born in 1837. The inspected metadata does not establish a parent-child connection to him.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6564,7 +6564,7 @@
    "outcome": "Margaret (Gendran) Varin, aged 75, Monroe Record-Commercial, 15 November 1906. The April 2024 index also gives birth on 20 October 1831 and death on 9 November 1906, agreeing with the certificate. These are index references; the newspaper original remains unread.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6576,7 +6576,7 @@
    "outcome": "Margaret Varin, aged 75, maiden name Gendron, death-column date 12 November 1906, Record Commercial publication 15 November 1906; spouse and parents blank. Julius Varin, aged 65, died 15 April 1891, Monroe Democrat publication 16 April 1891; John Varin, aged 56, died 15 January 1920, Monroe Evening News publication 16 January 1920; both also have blank spouse and parent fields. Julius and John are not established as Margaret's husband or son. Margaret's index death date conflicts with the certificate's 9 November date and equals its burial date, but the reason for the discrepancy is unproved.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6588,7 +6588,7 @@
    "outcome": "The completed search returned no pages. The archive's publication list does not include Record Commercial, so this does not test Margaret's indexed 15 November obituary. The original obituary remains unread.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -6600,7 +6600,7 @@
    "outcome": "These public-web checks supplied no readable 1900 household, circa-1850 marriage, or spouse-naming record. Julius Vairin results concerned unrelated New Orleans people. An 1863/64 Michigan gazetteer search result lists Julius Varin in Monroe's Varin & Martin boot and shoe business, but names no spouse and establishes no relationship to Margaret. This was a bounded public-web check, not an exhaustive census or marriage search.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-22",
@@ -7644,7 +7644,7 @@
    "outcome": "Born and baptized 2 April 1826, son of Joseph Gendron cultivateur and Marguerite Daigneau of the parish. Sponsors Étienne Leboeuf and Angélique Thessier dite Lavigne; sponsors and father declared unable to sign. Later archival typed copy; contemporary manuscript not newly inspected. No survival beyond baptism inferred. Needs work unchanged.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -7668,7 +7668,7 @@
    "outcome": "Joseph, son of Joseph Gendron cultivateur and Marguerite Daigneau, buried 26 January 1828, aged 1½, dead about 3 weeks; witnesses François and Antoine Hyneault. Same parents and broadly similar age make this a significant C181 lead. Supersedes an unqualified dismissal of the compiled January 1828 death/burial claim: approximate interval is consistent with early January but does not give exact 5 January. The typed child is Joseph, not Étienne, and the contemporary manuscript remains unread. No elimination; Needs work unchanged. Étienne would have been about 21 months old, versus the recorded 18 months. This qualifies the older rejection in Log 463; older rows are retained.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -7680,7 +7680,7 @@
    "outcome": "Recovered the same-parent Joseph infant burial 429. No separate Joseph baptism to Joseph Gendron/Marguerite Daigneau was detected within this bounded span. This is an OCR-assisted search with selected visual verification, not a complete manual reading or an exhaustive negative. Earlier 1825/before 2 Apr 1826 birth records and other parishes remain outside this screen. No C042/C181 disposition change.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -7800,7 +7800,7 @@
    "outcome": "NEW linked family act: St-Clément, MG 8 G 3 vol. 1 p. 267, C-2889 image 275, last entry, records burial on 7 July 1824 of an unnamed child of Joseph Gendron, cultivateur, and Marguerite Daigneau, privately baptized at home, dead avant-hier (5 July), aged half an hour. Witnesses Antoine and François Héneault could not sign. Sex is not explicit. This child was already dead before Étienne's 1826 birth and cannot be Joseph buried in January 1828. Full FR/EN prepared. Later typed copy, not contemporary manuscript; no candidate survival or grade change.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -7824,7 +7824,7 @@
    "outcome": "All 155 frames produced nonempty OCR. Newly located unnamed sibling burial at image 275; known Marguerite–Hercule Levasseur marriage at image 239. No separate Joseph baptism of Joseph Gendron and Marguerite Daigneau detected. Different-family comparisons visually read in full: Joseph Octave, 14 February 1826, son of Joachim Gendron and Angélique Hébert (image 349/p. 340); Angelle, 12 March 1826, daughter of Joseph Gendron and Marie-Anne Guy (image 352/p. 343; Josephte Daigneault is godmother). OCR-assisted screening is not an exhaustive visual absence proof. No repetition of the prior post-baptism images 356–434 screen; C181 remains unresolved.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -7836,7 +7836,7 @@
    "outcome": "Châteauguay, MG 8 G 6 vol. 4 p. 1229, C-2891 image 902: Joseph baptized 4 May 1806, born yesterday, son of Joseph Jeandron, laboureur, and Marguerite Deniau; sponsors Benjamin Cousino and Marie Huot could not sign; Bruguier, priest. Exact recorded names retained and stray typed e after laboureur noted. Event is known; complete text is the addition. Existing status remains probable older sibling, without a later explicit kinship link or secured later-life outcome. Does not resolve the 1828 Joseph/Étienne conflict.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -7848,7 +7848,7 @@
    "outcome": "Original census image 21/p. 1081, Joseph Gendron between Charles Allard and Jean Bte Hébert: 7 persons; 1 under 6, 2 from 6 to under 14, 2 from 14 to under 18; 1 married man from 25 to under 40 and 1 married woman from 14 to under 45. No count is entered for men 40–under 60, unlike the target father’s expected age of about 50. Household remains unassigned. Wife and children are unnamed; no separate Joseph child or subsequent life of the probable 1806 sibling established. This does not resolve C181. The expected age comes from the previously read later typed burial of Joseph Gendron, spouse of Marguerite Daigneau: died 31 December 1829, buried 1 January 1830, aged 54 (C-2889 image 489/p. 477). Census and burial ages can be wrong; this is a discrepancy, not an independently proved exclusion.",
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
-   "tier": "none"
+   "tier": "possible"
   },
   {
    "date": "2026-11-28",
@@ -8473,6 +8473,18 @@
    "baptism": "1819-11-18",
    "place": "Châteauguay",
    "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C181",
+   "name": "Etienne GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Saint-Clément later typed register, C-2889 frames 290–434; baptism https://heritage.canadiana.ca/view/oocihm.lac_reel_c2889/355 ; burial https://heritage.canadiana.ca/view/oocihm.lac_reel_c2889/429",
+   "action": "Manual visual review of every act subject and parent clause across 145 frames (142 distinct text pages 282–423; two duplicates and one title). Complete acts 23 November 1824–3 March 1828, plus opening 7 March baptism. Relevant Gendron acts and potential matches read in full. Compared the known baptism and burial and excluded Joseph Octave (frame 349: Joachim Gendron/Angélique Hébert).",
+   "outcome": "Needs work → Possible elimination. The only exact-parent child acts in the checked interval are Étienne's 2 April 1826 baptism and Joseph's 26 January 1828 burial, age 1½, dead about three weeks. No separate same-parent Joseph baptism found within those pages. Exact parents/parish and approximate age support a possible childhood death, but Joseph/Étienne and 18 / ~21 months remain unresolved; the contemporary burial manuscript is unread. No exact 5 January death date or confirmed elimination claimed. Counts:214 solid, 32 likely, 9 possible, 24 Needs work, 1 proposed. Existing manuscript/census audit preserved; four typed sources restored from workbook to candidate page. No PRDH credits used.",
+   "baptism": "1826-04-02",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "possible"
   }
  ]
 }
