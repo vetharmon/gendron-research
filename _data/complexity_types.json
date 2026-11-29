@@ -1,0 +1,18 @@
+{
+ "1": {
+  "label": "Infant burial",
+  "description": "closed by a burial in infancy, within about two years of the baptism"
+ },
+ "2": {
+  "label": "Childhood burial",
+  "description": "closed by a burial in childhood, before adulthood"
+ },
+ "3": {
+  "label": "Early adult record",
+  "description": "closed by an adult record dated 1849 or earlier"
+ },
+ "4": {
+  "label": "Long trail",
+  "description": "the trail runs to 1850 or later before it closes"
+ }
+}

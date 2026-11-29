@@ -1,0 +1,10 @@
+<details class="elimination-legend complexity-legend">
+    <summary>Complexity shapes</summary>
+    <p>Shapes rate how far a candidate had to be followed before his elimination closed. More sides, longer trail.</p>
+    <ul aria-label="Elimination complexity levels">
+      {% for level in site.data.complexity_types %}
+      {% assign cx_num = level[0] %}
+      <li><span class="complexity complexity-legend-shape" aria-hidden="true">{% include complexity-shape.html level=cx_num %}</span>Level {{ level[0] }} — {{ level[1].label | downcase }}</li>
+      {% endfor %}
+    </ul>
+  </details>

@@ -295,3 +295,9 @@ footer{border-top:1px solid var(--edge);margin-top:70px;padding-top:28px;padding
 .dash-side .filters label{min-width:0}
 .dash-side .filters input[type="range"]{width:100%}
 @media (max-width:920px){.dash-row{flex-direction:column}.dash-side{flex:none;width:100%}}
+
+/* Elimination complexity shapes */
+.complexity{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:22px;height:22px;vertical-align:middle}
+.complexity svg{width:20px;height:20px;fill:none;stroke:var(--accent-ink);stroke-width:2;stroke-linejoin:round}
+.complexity-legend-shape{width:18px;height:18px}
+.complexity-legend-shape svg{width:16px;height:16px}
