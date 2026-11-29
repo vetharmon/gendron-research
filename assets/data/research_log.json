@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "count": 707,
+ "count": 712,
  "entries": [
   {
    "date": "",
@@ -8485,6 +8485,66 @@
    "baptism": "1826-04-02",
    "place": "Beauharnois (St-Clément)",
    "tier": "possible"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C243",
+   "name": "François Napoléon Gendreau",
+   "researcher": "ChatGPT research team",
+   "source": "Official BAnQ succession and Bernier inventory indexes\nhttps://vetharmon.github.io/gendron-research/research-notes/2026-11-28-research-plan-first-pass.html",
+   "action": "Locate collateral estate files and complete a bounded inventory-index screen",
+   "outcome": "Seneville1895/dossier200 and Charles1894/dossier216 in E19,S20000,SS2,D253; Philomène1894/dossier44 in D55. All88 Bernier entries screened with no target entry. Index years are not death years; originals unread. No adult-clerk parentage bridge or grade change.",
+   "baptism": "1828-12-11",
+   "place": "Montmagny (St-Thomas)",
+   "tier": "likely"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C226",
+   "name": "François Régis Gendron",
+   "researcher": "ChatGPT research team",
+   "source": "Basinet catalogue3783819; Normandeau2024 municipal history, PDFpp735/805\nhttps://vetharmon.github.io/gendron-research/research-notes/2026-11-28-research-plan-first-pass.html",
+   "action": "Identify later repertory and exact collateral will/declaration targets",
+   "outcome": "Exact1876–1879section has33image references; zero newly read due explicit security block. New targets: Angèle Nadeau will6Oct1885, Léonard8091; Michel declaration26May1888, Tassé551. Modern finding aid only; no new Régis appearance or grade change.",
+   "baptism": "1828-03-07",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "likely"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C086",
+   "name": "François Cyrille Gendreau",
+   "researcher": "ChatGPT research team",
+   "source": "Calvary Cemetery transcription; BAnQ CE603,S7 catalogue\nhttps://vetharmon.github.io/gendron-research/research-notes/2026-11-28-research-plan-first-pass.html",
+   "action": "Check derivative cemetery evidence and original-record access",
+   "outcome": "1999transcription names Joseph Jerdo, died13Dec1863 age16, son of Sorell/Mary Cumm; Mary A death year blank; separate Mary Sharrow1837–1905. No gravestone original read. Sorel original requires sign-in/CAPTCHA. Name conflict and Likely grade retained.",
+   "baptism": "1821-08-10",
+   "place": "Berthierville (Ste-Geneviève-de-Berthier)",
+   "tier": "likely"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C127",
+   "name": "François Jandron and family",
+   "researcher": "ChatGPT research team",
+   "source": "Dionne1805act3206; Demers1825act3137, BAnQ4830912\nhttps://vetharmon.github.io/gendron-research/research-notes/2026-11-28-research-plan-first-pass.html",
+   "action": "Compare original title/property and Gendron intervention clauses",
+   "outcome": "1805→1825title link explicit; Durocher lot excluded and depth changes. Two readers agree1825wife is Marie Anne Parre and Catherine→Marie Anne correction; no Marie Madeleine alias or Missouri link established. Eight other downloaded Demers pages not newly read.",
+   "baptism": "1823-09-06",
+   "place": "Châteauguay",
+   "tier": "proposed"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C127",
+   "name": "François Jandron and family",
+   "researcher": "ChatGPT research team",
+   "source": "Recovered property-chain checkpoint updated2Nov2026\nhttps://vetharmon.github.io/gendron-research/research-notes/2026-11-28-research-plan-first-pass.html",
+   "action": "Correct completed-versus-pending research in the audit plan",
+   "outcome": "1794acquisition already located;15Gendron hits and later26displayed results already transcript-screened, with repeatedpage.34Paré result set remains pending. Historical completion reconciled today, not new searches; corrected report and action register.",
+   "baptism": "1823-09-06",
+   "place": "Châteauguay",
+   "tier": "proposed"
   }
  ]
 }
