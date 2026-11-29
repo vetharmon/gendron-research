@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "count": 712,
+ "count": 716,
  "entries": [
   {
    "date": "",
@@ -8545,6 +8545,54 @@
    "baptism": "1823-09-06",
    "place": "Châteauguay",
    "tier": "proposed"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C264",
+   "name": "Joseph Gendron",
+   "researcher": "ChatGPT",
+   "source": "Canadiana C-2893/251–520; complete acts at 318, 351, 383, 406, 476, 506 and 508",
+   "action": "Extend the prior Châteauguay register screen through 1849; read and independently check seven complete copied family acts with French text and English translation.",
+   "outcome": "All 270 frames processed. Four baptisms and three burials name Antoine Gendron / Marie Anne Lefebvre (Lefevre in 1845): Adelaide 1843/1844, Marie Elisabeth 1845/1846, Narcisse 1848 and Stanislas 1849. The earlier 1842 Adelaide remains a separate recorded birth. No parent-matched Joseph burial or identifying younger-Joseph baptism established. OCR with selected image readings, not a complete manual negative. Original 1860 Ontario return still needed; Andrew/Antoine conflict unresolved. Needs work unchanged.",
+   "baptism": "1829-11-07",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C110",
+   "name": "Olivier Gendron",
+   "researcher": "ChatGPT",
+   "source": "Canadiana C-2892/950–1040; Archange marriage /951, p.2753",
+   "action": "Screen 91 frames for the unresolved 1831 Thomas-Olivier burial and read the full 25 October 1830 Archange Gendron/Jean-Baptiste Rollin marriage.",
+   "outcome": "No identifying burial surfaced in this bounded OCR screen with selected image checks, covering 18 October 1830–13 January 1832. Châteauguay is exploratory, not the established burial parish. Some frames overlap earlier C264 coverage. The new marriage names deceased Thomas Gendron/Françoise Rufiange dite Laviolette and brother Charles; no link to Olivier or Isabelle Texier. Complete copied text and translation retained. Needs work unchanged.",
+   "baptism": "1823-02-12",
+   "place": "St-Régis (St-François-Régis)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C220",
+   "name": "George Gendron",
+   "researcher": "ChatGPT",
+   "source": "Canadiana C-2893/291 and /318; Mackay Montréal directories 1863–64,1864–65,1865–66",
+   "action": "Read two complete collateral acts and check contemporary directory surname groups.",
+   "outcome": "Joseph Gendron/Adeline Tranquille marriage 10 October 1842 names groom’s parents Joseph Gendron/Marie Anne Guy; witnesses Antoine Marchand/Louis Tranquille, no kinship. Son Joseph born/baptized 31 October 1843; sponsors Etienne Tranquille/Marguerite Gendron, no kinship. Neither names George. Mother’s omitted deceased marker preserved without survival inference. Directory OCR and selected original pages identified no George; George Hypolite is a street in an unrelated widow entry. No proof of absence. Needs work unchanged.",
+   "baptism": "1828-02-01",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C015",
+   "name": "Hubert Gendreau",
+   "researcher": "ChatGPT",
+   "source": "Canadiana C-3018/293, Saint-Basile B90, p.1974",
+   "action": "Read and independently check the complete copied baptism of Édouard, 4 November 1849, with French text and English translation.",
+   "outcome": "Born 3 November; parents Édouard Jandreau/Éléonore Bélanger; sponsors Charles Claret/Modeste Martin. Couple agrees with the previously read 1849 marriage. No Hubert or stated sponsor relationship. Later manuscript copy, not autograph register. The marginal surname is qualified. This extends the collateral family without establishing Hubert’s fate. Needs work unchanged.",
+   "baptism": "1816-10-02",
+   "place": "Montmagny (St-Thomas)",
+   "tier": "none"
   }
  ]
 }
