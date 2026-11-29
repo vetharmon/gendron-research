@@ -24,6 +24,7 @@
           {% when 'abstract' %}{% assign text_heading = 'Record abstract' %}
           {% when 'index_summary' %}{% assign text_heading = 'Index or compiled summary' %}
           {% when 'archival_transcription' %}{% assign text_heading = 'Archival transcription' %}
+          {% when 'unverified_transcription' %}{% assign text_heading = 'Unverified draft transcription' %}
         {% endcase %}
         <article class="panel document-card" id="document-{{ document_key | escape }}">
           <h3>{{ primary.document_title | default: primary.label | escape }}</h3>
@@ -44,7 +45,7 @@
               </section>
               {% if primary.translation %}
                 <section class="document-text document-translation" lang="en">
-                  <h4>English translation{% if primary.text_type == 'abstract' or primary.text_type == 'index_summary' %} · summary{% elsif primary.text_type == 'partial_transcription' %} · partial{% endif %}</h4>
+                  <h4>English translation{% if primary.text_type == 'abstract' or primary.text_type == 'index_summary' %} · summary{% elsif primary.text_type == 'partial_transcription' %} · partial{% elsif primary.text_type == 'unverified_transcription' %} · unverified draft{% endif %}</h4>
                   <p>{{ primary.translation | escape | newline_to_br }}</p>
                 </section>
               {% endif %}
