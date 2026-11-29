@@ -1,0 +1,20 @@
+{%- capture em_used_csv -%}
+  {%- for em_legend_candidate in site.candidates -%}
+    {%- capture em_legend_code -%}{%- include elimination-method-code.html candidate=em_legend_candidate -%}{%- endcapture -%}
+    {%- if em_legend_code != empty -%}{{- em_legend_code -}},{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign em_used_codes = em_used_csv | split: ',' | uniq -%}
+{%- if em_used_codes.size > 0 -%}
+<details class="elimination-legend">
+  <summary>Evidence symbols</summary>
+  <p>Symbols show the main evidence behind an elimination. The assessment badge gives the level of confidence.</p>
+  <ul aria-label="Elimination evidence types">
+    {% for method in site.data.elimination_method_types %}
+      {% if em_used_codes contains method[0] %}
+      <li><span class="elimination-legend-icon" aria-hidden="true">{{ method[1].icon }}</span>{{ method[1].label }}</li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</details>
+{%- endif -%}

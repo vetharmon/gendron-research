@@ -1,0 +1,10 @@
+{%- comment -%}Only reviewed elimination assessments receive an evidence symbol.{%- endcomment -%}
+{%- assign em_categories = 'excluded,qualified' | split: ',' -%}
+{%- assign em_tiers = 'solid,likely,possible' | split: ',' -%}
+{%- if em_categories contains include.candidate.category and em_tiers contains include.candidate.tier -%}
+  {%- unless include.candidate.duplicate_of -%}
+    {%- assign em_id = include.candidate.url | remove: '/candidates/' | remove: '/' | upcase -%}
+    {%- assign em_code = site.data.elimination_methods[em_id] -%}
+    {%- if em_code and site.data.elimination_method_types[em_code] -%}{{- em_code -}}{%- endif -%}
+  {%- endunless -%}
+{%- endif -%}

@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29",
- "count": 722,
+ "count": 734,
  "entries": [
   {
    "date": "",
@@ -8664,6 +8664,150 @@
    "outcome": "Reconciled the 28 November audit with the current narrative and workbook. Both handwritten baptism copies were read in that audit; selected the civil text and supplied its English translation. Preserve godfather Duport (civil), Dubois (parish) and Dufort (typed). The father's 1851 act names Catherine without surname or parents and Joseph Gendron as an unqualified witness; the 1857 act supplies Catherine Tranquille. No fresh manuscript inspection or later identity is claimed. The museum's A2018.034 online item contains the modern index and derivatives, not a separate original-return image; the original 1860 return remains unread. Needs work unchanged.",
    "baptism": "1829-11-07",
    "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Existing candidate dossiers and public typed acts",
+   "action": "Reconcile the two prior families, the omitted younger Toussaint, and the 1842 godfather identification",
+   "outcome": "Ten documented baptisms for Toussaint/Claire after restoring the 1835–1836 child. Older Toussaint 1828 is not proved alive 1842. The known Gendron/Gervais Jean-Baptiste 1831 died 1833, but incomplete index coverage does not exclude another son. The 1842 godfather remains probable; no elimination.",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Canadiana C-2889/776; MG8 G3 vol 3 p 763",
+   "action": "Read and independently check the complete 20 May 1836 infant Toussaint burial; preserve FR/EN",
+   "outcome": "Died previous day, fourteen months, child of Toussaint Gendron and Claire Lorin as typed. Witnesses Pierre Petit/François Hainault, no relationships. Repeated trente retained. This is the younger 1835 child, not C240 and not C080. https://heritage.canadiana.ca/view/oocihm.lac_reel_c2889/776",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Canadiana C-2889/864; MG8 G3 vol 3 p 851",
+   "action": "Read and independently check the complete 19 February 1838 adult burial; compare old readings",
+   "outcome": "Typed Toussaints Gendron, local day labourer 43, died 18 February; Pierre Petit/François Hainault witness without kinship. No wife/parents/children. Compatible with C080 father but not independently identified. Prior Constant and differing age/witness readings require manuscript comparison. https://heritage.canadiana.ca/view/oocihm.lac_reel_c2889/864",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Canadiana C-2890/60; MG8 G3 vol 3 p 1119",
+   "action": "Reread Lucie baptism 19 December 1842 and exact godfather relationship",
+   "outcome": "Lucie born 18 December, JB Gendron/Claire Rollin parents; godfather JB Gendron expressly frère. No godfather parents or full/half distinction; godmother Lucie relationship unstated. Strong/probable C080, not exclusive. An 1842 appearance is not incompatible with Franklin later Missouri life. https://heritage.canadiana.ca/view/oocihm.lac_reel_c2890/60",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Canadiana C-2890/615; MG8 G3 vol 5 p 1662; earlier Log 670",
+   "action": "Reread Zoé/Louis Ranger marriage and audit the Claire death claim",
+   "outcome": "Neither bride parent is called deceased in the typed copy. Groom father is called deceased then father-witness; internal inconsistency retained. Earlier original-reading log calls only Toussaint deceased. Withdraw Claire 1842–1849 death window; no new C080 appearance. https://heritage.canadiana.ca/view/oocihm.lac_reel_c2890/615",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Mes Aïeux public name indexes",
+   "action": "Isolate 1858 Montréal Jean-Baptiste Gendron/Ozime Payette marriage as a parentage target",
+   "outcome": "Public page lists 1858 Montréal marriage; no parents, ages, exact date or original recovered. Generic bride link says Pauze while visible text/popup say Payette: retain inconsistency. Unassigned to C080. https://www.mesaieux.com/genealogie/jean-baptiste_gendron ; https://www.mesaieux.com/genealogy/osine_payette",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Mes Aïeux public census-name entries and bounded web discovery",
+   "action": "Test Ozime/Ozine/Osine/Ozyne/Rosine/Ausine with Gendron,Payette,1858,1881,1891",
+   "outcome": "1881 Jean-Baptiste/Ozine Gendron in Quartier Est and 1891 Jean-Baptiste/Ausine Gendron in East Ward are discovery leads. No ages,district/page or originals recovered. Do not merge them with each other or 1858 marriage/C080. Repeated web hits are not independent corroboration or negative record evidence.",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "BAnQ Montréal-region inventories-after-death index 1791–1840",
+   "action": "Run corrected full-form surname/given-name searches; inspect result names/spouses",
+   "outcome": "Gendron 23 details read; Gendreau 4,Jeandron 0,Jandron 0,Rollin female 1,Rolin 0; Toussaint given 157 name/spouse labels screened. No target couple. Rollin hit François Viau/Marie Rollin 4 July 1820 Longueuil. Initial queries omitting unused fields were invalid and discarded. No original inventories read; bounded index negative only. https://www2.banq.qc.ca/archives/genealogie_histoire_familiale/ressources/bd/recherche.html?id=INVENTAIRE_MONTREAL_20170823",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "BAnQ tutorship/Thémis finding aids; UQAM CHRS/SIRS",
+   "action": "Check chronological coverage and access for 1838–1840 minor-child records",
+   "outcome": "BAnQ public tutorship index 1791–1807 and Thémis 1794–1827 too early. UQAM later tutorship index described as 1840–1872 in body (heading 1972) requires SIRS login; no data searched. No candidate-specific original found. https://chrs.uqam.ca/index.php/liste-des-jeux-de-donnees/ ; https://sirs.uqam.ca/",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Earlier Log 672/675; Claire 1865 compiled profile; Ancestry/LAC/BAnQ access routes",
+   "action": "Reconcile archived original-reading history and document unsuccessful access attempts",
+   "outcome": "Earlier log already describes Claire 3 May 1865 burial image d13p_01710592, about 60,wifeJB. Original not independently rechecked. Attempted Ancestry route explicitly prohibited automated access; LAC census robots, BAnQ Advitam challenge and Notre-Dame directory 403 also stopped retrieval. Access limits are not negative genealogy evidence. No PRDH credits used.",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Existing original-source dossiers and public compiled family pages",
+   "action": "Screen new discovery hits against established parentage and prior work",
+   "outcome": "1851 Mary Laughlin groom has JB/Marie Courtemanche parents; Esther Dupuis belongsC222; Louise Larose/Chagnon C152.1868 Hunault and 1870 Tisseur compiled grooms born 1840s to other parents.1874 Lucie/Pierre Bayard bride compiled 1849 Pierre/Lucie Farrell, not 1842 half-sister. No new C080 identity.",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Public discovery searches and prior census coverage",
+   "action": "Test birth/parent/name/place variants and identify the next nonduplicative searches",
+   "outcome": "Exact 1821 birth and Toussaint/Claire; John/JB Gendron,Jondro,Jandron,Jondrow,Jendro,Gendrow,Johndro,Jandreau; border locality and sibling variants produced no attributable later C080 record. Bounded public discovery only. Prior Fort Covington 1860/1870/1880 federal screens not repeated.1855/1865/1875 NY state census and 1858 marriage parentage remain possible next routes.",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
    "tier": "none"
   }
  ]

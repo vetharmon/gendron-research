@@ -1,0 +1,52 @@
+{
+  "death": {
+    "icon": "⚰️",
+    "label": "Death or burial",
+    "description": "death or burial record"
+  },
+  "marriage": {
+    "icon": "💍",
+    "label": "Marriage",
+    "description": "marriage record"
+  },
+  "census": {
+    "icon": "🏠",
+    "label": "Census",
+    "description": "census record"
+  },
+  "family": {
+    "icon": "👪",
+    "label": "Family records",
+    "description": "family records"
+  },
+  "witness": {
+    "icon": "✍️",
+    "label": "Witness appearance",
+    "description": "witness appearance"
+  },
+  "identity": {
+    "icon": "🔎",
+    "label": "Identity or parentage",
+    "description": "identity or parentage evidence"
+  },
+  "military": {
+    "icon": "🪖",
+    "label": "Military service",
+    "description": "military service record"
+  },
+  "prison": {
+    "icon": "🔒",
+    "label": "Prison",
+    "description": "prison record"
+  },
+  "notarial": {
+    "icon": "📜",
+    "label": "Notarial record",
+    "description": "notarial record"
+  },
+  "other": {
+    "icon": "❓",
+    "label": "Other evidence",
+    "description": "other or unconfirmed identifying evidence"
+  }
+}
