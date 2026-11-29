@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28",
- "count": 718,
+ "generated": "2026-11-29",
+ "count": 722,
  "entries": [
   {
    "date": "",
@@ -8616,6 +8616,54 @@
    "outcome": "Couple/date and witnesses Louis Laberge, Gabriel Laberge, Pierre Desjardins, Pierre Jeandron, J. Bte. Jeandron confirmed in later typed copy. No parents, ages, residences or witness kinship given; Pierre Jeandron is not expressly the father. Does not prove Marguerite’s compiled Pierre Gendron/Marie Des-Anges Rufiange parentage, the St-Régis same-couple link, or Marie Laviolette / Rufiange equality. A compiled 30 November 1825 death may derive from S35 and is not independent corroboration. Navigation anchors are not a broad name screen. Needs work unchanged.",
    "baptism": "1823-02-12",
    "place": "St-Régis (St-François-Régis)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C006",
+   "name": "Jean Baptiste GENDREAU",
+   "researcher": "ChatGPT",
+   "source": "MNHS original census images: 1857 Fairmount, Martin County, stamped p.173A line14, identifier 1857-mn1857_3-0342-14; 1875 Marysville, Wright County, p.282 line21 and next row, 1875-mnsc_19-0161-21.",
+   "action": "Read two public original census images and preserve selected English abstracts, independent reading limits and unresolved identities.",
+   "outcome": "Read the original 1857 Fairmount, Martin County, census, stamped 173A, line 14: [Jno?] B. Jandron [possibly Jaudron], 42, male, Massachusetts, native-voter mark 1, laborer, in dwelling/family 4 with Geo and Levi Milligan and Stephen Faris; no relationships stated. The age is approximately compatible, but the birthplace and voter field conflict with C006’s Québec birth and no family link is supplied. Keep the entry unassigned. Also read the original 1875 Marysville, Wright County, census, page 282, line 21 and next row: Ambrose Gendreau, 60, Canada, with Onezine [uncertain reading], 51, Canada; both parents’ birthplaces Canada, no parent names. This is collateral evidence for C022’s proposed Minnesota family, not C006’s identity. C006 remains Needs work and is still established only through the 6 October 1840 Chambly brother-witness record.",
+   "baptism": "1816-04-26",
+   "place": "Varennes (Ste-Anne)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C034",
+   "name": "Amand GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Existing C169 source texts: Deschambault 7 February 1853 marriage, act 13400852; Saint-Alban 24 February 1868 remarriage, act 13605745.",
+   "action": "Reconcile the Saint-Alban Aimé/Auger comparison against the already documented C169 parentage chain; retain the separate Vatican inventory date.",
+   "outcome": "The 24 February 1868 Saint-Alban marriage to Marie Vitaline Auger is already documented for C169. It names Aimé as widower of Marguerite Auger; the 7 February 1853 Deschambault marriage names his parents Abraham Gendron and Henriette Grimard. These existing recorded acts resolve the Saint-Alban comparison to a different parental family and supersede the claim that only an unsourced tree suggested that alternative. No fresh original reading. The distinct Vatican inventory entry Amat Gendron / Marie Auger, literally dated 16 January 1868, remains unassigned; it is not silently equated with the February marriage. No later C034 event; Needs work unchanged.",
+   "baptism": "1818-02-02",
+   "place": "Île-Perrot (Ste-Jeanne-de-Chantal)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C110",
+   "name": "Olivier GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Canadiana C-2891/828, typed p. 1160, F.M. 8 G6 vol. 3; /913, p. 1240, vol. 4; /992, p. 1318, vol. 4",
+   "action": "Locate and independently read three complete later typed baptism copies for children named in the possible Thomas Jeandron / Tessier family; preserve full French readings and English translations.",
+   "outcome": "Thomas was baptized 30 August 1804, born yesterday, with mother Josephte Tessier and sponsors Louis Jeandron / Marguerite Silvestre. Antoine was born and baptized 3 August 1806, mother Elisabeth Tessier, sponsors Antoine Jeandron / Catherine Tessier. Charles was born and baptized 16 June 1808, mother Elisabeth Tessier, father Thomas Jeandron laboureur du lieu, sponsors Charles d’Août / Marguerite Tessier. Josephte is not silently reconciled to Elisabeth or Isabelle. No sponsor kinship is stated. These are precise possible-family targets, not established siblings of C110; no Olivier, Ogdensburg or later-event link emerges. Needs work unchanged.",
+   "baptism": "1823-02-12",
+   "place": "St-Régis (St-François-Régis)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C264",
+   "name": "Joseph GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Recorded 28 November manuscript audit: baptism act 4589039 (civil and parish copies); family acts 13400864, 13557441, 13560046, 5507410; museum A2018.034 index metadata.",
+   "action": "Reconcile previously recorded original readings with the narrative and workbook; select the civil baptism text and add full English translations, retaining copy differences and the unqualified Joseph witness.",
+   "outcome": "Reconciled the 28 November audit with the current narrative and workbook. Both handwritten baptism copies were read in that audit; selected the civil text and supplied its English translation. Preserve godfather Duport (civil), Dubois (parish) and Dufort (typed). The father's 1851 act names Catherine without surname or parents and Joseph Gendron as an unqualified witness; the 1857 act supplies Catherine Tranquille. No fresh manuscript inspection or later identity is claimed. The museum's A2018.034 online item contains the modern index and derivatives, not a separate original-return image; the original 1860 return remains unread. Needs work unchanged.",
+   "baptism": "1829-11-07",
+   "place": "Châteauguay",
    "tier": "none"
   }
  ]
