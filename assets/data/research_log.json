@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29",
- "count": 743,
+ "count": 750,
  "entries": [
   {
    "date": "",
@@ -8916,6 +8916,90 @@
    "outcome": "Reported original Toussaint 1838 age 40 differs from typed 43; burial supplies no spouse/children, father identity remains correlation. 304 female Saint-Clément index burials cover 1843–1849, not all years; Claire 1865 lead stays open. Original 1853 godfather remains unassigned. Earlier source text/publication flags preserved. No PRDH credits used; Needs work unchanged.",
    "baptism": "1821-06-22",
    "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "Original 1851 Châteauguay census, RG31 C-1121, pages 27–28; LAC census guide",
+   "action": "Re-read selected nominal lines 40–50 and continuation; check ages, residence columns and census timing.",
+   "outcome": "Joachim is 66 and Bénony 21. Bénony is a resident family member, but no parent-child relationship is given. Line 41 begins a one-storey wooden house with two families; lines 40 and 45 are nonmembers. Canada East enumeration began 12 January 1852 and uses age at next birthday, so the younger 1832 comparison can fit conditionally. No C097 identity or elimination.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "Saint-Joachim typed register, C-2893 images 251–377 and 379–490",
+   "action": "OCR-screen 239 additional images and visually read relevant family and rare-name hits; preserve exact coverage.",
+   "outcome": "The new span runs from a continuation of 6 September 1841 through 29 December 1848; image 378 was already read. All 239 images were ultimately retrieved. No later Bélonie/Benoni Gendron was identified. This is OCR discovery with selected visual checks, not complete visual reading or proof of absence.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "C-2893 image 288, typed page 3475, 15 September 1842",
+   "action": "Transcribe and translate the full Jean-Baptiste Gendron burial; compare the parental-couple names.",
+   "outcome": "Jean-Baptiste, 85, day labourer and husband of Josephte Rousselle dite Sanssouci, died 13 September and was buried 15 September 1842. Witnesses: Francois Augé and Benoit Bély. The spouse names resemble Nicolas’s parents in 1817, but this burial names neither Nicolas nor Bélonie and states no kinship. Conditional grandfather comparison; handwritten original unread.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "C-2893 images 399 and 446; typed baptisms of 15 May 1846 and 16 September 1847",
+   "action": "Read complete French entries with independent checks and English translations.",
+   "outcome": "Pierre in 1846 is son of Pierre Rufiange / Marie Anne Augé, with sponsors Pierre Rufiange / Suzanne Augé. Marie Philomène in 1847 is daughter of Pierre Rufiange / Marie Anne Gendron, with sponsors Antoine Poineau / Marguerite Gendron. No maternal parents or sponsor kinship; no Bélonie. Preserve the 1845 Magdeleine / 1846 Marie Anne Augé / 1847–1849 Marie Anne Gendron names as unmerged comparisons.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "C-2893 image 348; existing C146 originals 2370127 and 4594023; NosOrigines 2209162",
+   "action": "Identify the newly read 1844 typed burial against existing candidate evidence; audit sibling chronology.",
+   "outcome": "Édouard’s 28 September 1844 burial is already C146, not Bélonie. The typed copy names Nicolas Gendron / Suzanne Poineau and witnesses Raphael Gendron / Pierre Boursier; the handwritten Pierre surname remains uncertain. C146’s checked birth of 20 September 1824 is 41 days after Sophie’s compiled 10 August 1824 claim; Sophie’s original baptism is required. No new manuscript reading or C097 elimination.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "HBCA B.239/u/1, 1823–1851, reel 1M853; official engagement and contract indexes",
+   "action": "Visually screen every name in the main G section, PDF pages 114–131 / printed pages 130–147, slots 769–876; compare index hits.",
+   "outcome": "No Bélonie/Benoni Gendron or Gendreau identified in this bounded 18-frame section; final three slots blank. No. 791, François Gendron, first engaged at Edmonton on 2 May 1827, and no. 778, Bélonie Gibeault, 24, Montréal, first entered at Factory on 9 July 1825, concern other men. Official indexes supply no C097 locator. This does not establish absence from all employment; contracts can be missing or never made.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "Drouin reel 177 inventory; 1868 Fitchburg retrieval; St. Patrick’s Chateaugay, NY marriage transcription, 1863–1915; live workbook",
+   "action": "Check later original-record routes and reconcile the public candidate with the source-of-truth narrative.",
+   "outcome": "Reel 177 covers 1836–1890 and the four unread family marriages in 1855, 1857, 1858 and 1863; catalogue only. Charles’s 18 January 1858 original was already completed and is restored from the Sheet to the site. The 1868 Fitchburg original remains unread after access denial; the bounded New York transcription supplies no match. C226’s godfather clue lacks an act. No PRDH credits. Needs work / tier none unchanged.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
    "tier": "none"
   }
  ]
