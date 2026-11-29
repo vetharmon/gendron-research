@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29",
- "count": 750,
+ "count": 752,
  "entries": [
   {
    "date": "",
@@ -8998,6 +8998,30 @@
    "source": "Drouin reel 177 inventory; 1868 Fitchburg retrieval; St. Patrick’s Chateaugay, NY marriage transcription, 1863–1915; live workbook",
    "action": "Check later original-record routes and reconcile the public candidate with the source-of-truth narrative.",
    "outcome": "Reel 177 covers 1836–1890 and the four unread family marriages in 1855, 1857, 1858 and 1863; catalogue only. Charles’s 18 January 1858 original was already completed and is restored from the Sheet to the site. The 1868 Fitchburg original remains unread after access denial; the bounded New York transcription supplies no match. C226’s godfather clue lacks an act. No PRDH credits. Needs work / tier none unchanged.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "Canadiana C-2892 images 477–478; NosOrigines profile 2209162",
+   "action": "Visually read the complete 6 August 1824 Sophie baptism and adjacent 10 August entry; compare the compiled birth and sponsor claims.",
+   "outcome": "Typed page 2289 names Sophie born and baptized 6 August, parents Cyprien Jandron / Catherine Dugas, sponsors Pierre Mercier / Marguerite Gervais. NosOrigines attaches the same sponsors to a claimed 10 August child of Nicolas / Suzanne. Probable birth-detail conflation: withdraw that attachment and the premise of the earlier 41-day sibling conflict. Page 2290 has Vital’s burial on 10 August. The 1857 bride’s parents remain unverified; no new C097 life event or elimination.",
+   "baptism": "1822-03-05",
+   "place": "Châteauguay",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C097",
+   "name": "Benoni GENDRON",
+   "researcher": "Chat",
+   "source": "Saved research files, workbook Files table, private archive and existing C235 source metadata",
+   "action": "Check for saved originals of the four remaining family marriages and assess the reported Sophie image locator.",
+   "outcome": "No original located for Marguerite / Dufort (1855), Sophie / Amiot (1857), Philomène / David (1858) or Mathieu / Duquet (1863). Existing Charles 1858 metadata gives DGS 005468919, images 371–372 of 581; Sophie image 363 is only a plausible same-film crosswalk, not verified. No new marriage image was read. No PRDH credits or external messages; Needs work / tier none unchanged.",
    "baptism": "1822-03-05",
    "place": "Châteauguay",
    "tier": "none"
