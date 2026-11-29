@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "count": 716,
+ "count": 718,
  "entries": [
   {
    "date": "",
@@ -8592,6 +8592,30 @@
    "outcome": "Born 3 November; parents Édouard Jandreau/Éléonore Bélanger; sponsors Charles Claret/Modeste Martin. Couple agrees with the previously read 1849 marriage. No Hubert or stated sponsor relationship. Later manuscript copy, not autograph register. The marginal surname is qualified. This extends the collateral family without establishing Hubert’s fate. Needs work unchanged.",
    "baptism": "1816-10-02",
    "place": "Montmagny (St-Thomas)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C110",
+   "name": "Olivier Gendron",
+   "researcher": "ChatGPT",
+   "source": "Canadiana C-3025/627–693; next-parish title card /694; selected acts /649,/654,/660,/661,/664–665,/668,/691",
+   "action": "Manually screen all 67 continuation frames and preserve eight complete copied acts plus one short abstract with independently checked French readings and English translations.",
+   "outcome": "No later event identified for Olivier or Thomas Gendron / Isabelle Texier. Duplicate photographs 650/651, 657/658, 662/663 add no manuscript coverage. Copy ends 26 December 1830; later portion includes missing text and chiefly baptism/marriage abstracts, so not a complete burial negative and cannot resolve 1831. New M1 makes Antoine brother of Marguerite Gendron, widow of Joseph Robidoux; M18 gives son Pierre; M13 gives daughter Judith with brothers Pierre/Louis. Louis is not equated with Olivier’s godfather. S35 Marie Laviolette is not identified as Marie Des-Anges Rufiange. Other sponsors/witnesses remain unassigned; uncertain names bracketed. Needs work unchanged.",
+   "baptism": "1823-02-12",
+   "place": "St-Régis (St-François-Régis)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-28",
+   "candidate": "C110",
+   "name": "Olivier Gendron",
+   "researcher": "ChatGPT",
+   "source": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2891/449; MG8 G6 volume 3, p. 784",
+   "action": "Locate and independently read the complete 4 February 1793 Joseph Robidou / Marguerite Jeandron marriage copy to test the compiled parental connection.",
+   "outcome": "Couple/date and witnesses Louis Laberge, Gabriel Laberge, Pierre Desjardins, Pierre Jeandron, J. Bte. Jeandron confirmed in later typed copy. No parents, ages, residences or witness kinship given; Pierre Jeandron is not expressly the father. Does not prove Marguerite’s compiled Pierre Gendron/Marie Des-Anges Rufiange parentage, the St-Régis same-couple link, or Marie Laviolette / Rufiange equality. A compiled 30 November 1825 death may derive from S35 and is not independent corroboration. Navigation anchors are not a broad name screen. Needs work unchanged.",
+   "baptism": "1823-02-12",
+   "place": "St-Régis (St-François-Régis)",
    "tier": "none"
   }
  ]
