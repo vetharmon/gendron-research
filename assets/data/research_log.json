@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29",
- "count": 734,
+ "count": 743,
  "entries": [
   {
    "date": "",
@@ -8806,6 +8806,114 @@
    "source": "Public discovery searches and prior census coverage",
    "action": "Test birth/parent/name/place variants and identify the next nonduplicative searches",
    "outcome": "Exact 1821 birth and Toussaint/Claire; John/JB Gendron,Jondro,Jandron,Jondrow,Jendro,Gendrow,Johndro,Jandreau; border locality and sibling variants produced no attributable later C080 record. Bounded public discovery only. Prior Fort Covington 1860/1870/1880 federal screens not repeated.1855/1865/1875 NY state census and 1858 marriage parentage remain possible next routes.",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "HGIS Canada / Dillon-TCP 1881 data, East Ward D, household 353",
+   "action": "Read the modern surname-filtered census extraction and locate its original",
+   "outcome": "Four Gendron entries: Jean 46 merchant, Ozine 46, Philomène 25 dressmaker, Arthur 19 architect. This table omits other surnames in the same household. Subsequently verified against original e008160067; no relationships supplied by the 1881 form. https://jimclifford.ca/hgiscanada/places/qc/montr-al-east-ward-quartier-qc090004-1881/residents/d/g/",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "LAC original 1881 census e008160067; C-13217, district 90/D, p 70, family 353",
+   "action": "Read the complete nine-person household; independent second reading; preserve French/English abstract",
+   "outcome": "Main Gendron ages 46/46/25/19 confirmed; same family contains Guillaume Payette 83 and Josepte 80, plus Georgiana Harnois 33 and two other men. No relationship column. Payettes are co-residents, not proved parents. Incidental surname/age uncertainties retained. Age 46 conflicts with C080's age 59. No link to 1858 marriage or C080. https://data2.collectionscanada.gc.ca/e/e327/e008160067.jpg",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "LAC original 1891 census 30953_148207-00340; T-6405",
+   "action": "Locate and independently read Montréal Centre 172, B East Ward division 1, p 10, family 35, 13 May 1891",
+   "outcome": "J. Bte Gendron 65; Ausine 54, wife; Alice 3, daughter as recorded; Léonore [surname uncertain], 20 domestic and Frank [surname uncertain], 60 day labourer complete five-person family. Gendrons Québec-born with both parents Québec-born, no parent names; occupations dashes. Adults read/write. C080 would be 69, discrepancy alone insufficient. 1881/1891 unlinked. https://data2.collectionscanada.gc.ca/1891/jpg/30953_148207-00340.jpg",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "CVHS Valentine Project record 82000, source 11.1083, Ref_id 22804",
+   "action": "Read exact public Henry/Jendron marriage abstract and compare earlier reported original",
+   "outcome": "John Henry/Lucy Jendron, 13 November 1862, Saint-Louis-de-Gonzague Church-of-Scotland-connected Presbyterian congregation. Both Beauharnois residents; Rang , Louis and Marion Cumming witnesses; James Thomson Paul minister. No parents or ages. Independent abstract, not manuscript read. No proved 1842 half-sister identity or Louis Ranger match; no C080. https://cvhs.ca/udm/data-sets/1/records/82000",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "CVHS public surname, mother and spouse indexes; selected record details",
+   "action": "Screen Henry 43 labels and recorded Jendron/Gendron variants; inspect source guide and selected namesakes",
+   "outcome": "No securely attached later Henry/Lucy family. Mother/spouse variants yielded no identifying child. Same-church 1860 Malcome Cumming/Marion Maxwell is a possible witness candidate only. Source 11=M333 reel 11/GSU 1992753, frame/page 1083; shared DGS 5205997, exact item unproved. No original/copy request. Public Drouin reel 212 lacks 1862; separate reel 210 covers it. https://cvhs.ca/sources-e",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "BAnQ non-Catholic Montréal marriages 1766–1899; NosOrigines public normal form",
+   "action": "Run bounded surname/spouse queries with explicit blank unused fields and successful controls",
+   "outcome": "BAnQ Gendron/Gendreau/Jendron first-field 0, Gendron/Jendron second-field 0; Payette 5 entries 1873, 1883, 1887, 1891, 1894–95, none 1858. Unusable year query and timed-out controls not treated as negatives. NosOrigines Gendron/Payette variants no matching couple; Toussaint control worked. Bounded index coverage only. https://www2.banq.qc.ca/archives/genealogie_histoire_familiale/ressources/bd/recherche.html?id=MARIAGE_MONTREAL_20170823",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "La Patrie 1888 finding aid; official architect profile; published historical study",
+   "action": "Follow 1881 Arthur architect to a precise marriage-notice target",
+   "outcome": "Finding aid PDF page 4 indexes Arthur Gendron/Hélène Brière in La Patrie 7 February 1888, page 4 and wedding celebration of architect A. Gendron 8 February, page 4. Publication dates, not proved wedding day. Official architect dates 1863–1906; identity with census Arthur 19 unproved. Newspaper notices/parents not recovered. https://www.canardscanins.ca/roots/pfd/ArticlesLaPatrie1888S.pdf",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "1881 original co-residents; MesAieux public Payet/Simard pages; Drouin reel 107 inventory",
+   "action": "Test Guillaume Payette 83 and Josepte 80 through a named-couple index lead",
+   "outcome": "Public index gives Guillaume Payette/Josette Symard, 1827, L’Assomption; exact day/parents absent. Identity with elderly co-residents and relationship to Ozine unproved. NosOrigines searches no matching couple. Drouin reel 107 covers St-Pierre-du-Portage 1816–1850, an exact marriage/baptism retrieval route, not an inspected act. https://www.mesaieux.com/genealogy/guillaume_payet",
+   "baptism": "1821-06-22",
+   "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-11-29",
+   "candidate": "C080",
+   "name": "Jean Baptiste Gendron",
+   "researcher": "Chat",
+   "source": "Latest published C080 father/brothers update and independent typed-copy readings",
+   "action": "Reconcile copy distinctions and bounded negatives without changing assessment",
+   "outcome": "Reported original Toussaint 1838 age 40 differs from typed 43; burial supplies no spouse/children, father identity remains correlation. 304 female Saint-Clément index burials cover 1843–1849, not all years; Claire 1865 lead stays open. Original 1853 godfather remains unassigned. Earlier source text/publication flags preserved. No PRDH credits used; Needs work unchanged.",
    "baptism": "1821-06-22",
    "place": "Beauharnois (St-Clément)",
    "tier": "none"
