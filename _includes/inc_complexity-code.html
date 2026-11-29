@@ -1,0 +1,12 @@
+{%- comment -%}Only eliminated assessments receive a complexity level.{%- endcomment -%}
+{%- assign cx_tiers = 'solid,likely,possible' | split: ',' -%}
+{%- if cx_tiers contains include.candidate.tier -%}
+  {%- unless include.candidate.duplicate_of -%}
+    {%- assign cx_id = include.candidate.url | remove: '/candidates/' | remove: '/' | upcase -%}
+    {%- assign cx_level = site.data.complexity[cx_id] -%}
+    {%- if cx_level -%}
+      {%- assign cx_key = cx_level | append: '' -%}
+      {%- if site.data.complexity_types[cx_key] -%}{{- cx_level -}}{%- endif -%}
+    {%- endif -%}
+  {%- endunless -%}
+{%- endif -%}

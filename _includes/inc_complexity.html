@@ -1,0 +1,6 @@
+{%- capture cx_selected -%}{%- include complexity-code.html candidate=include.candidate -%}{%- endcapture -%}
+{%- if cx_selected != empty -%}
+  {%- assign cx_type = site.data.complexity_types[cx_selected] -%}
+  {%- assign cx_label = 'Complexity level ' | append: cx_selected | append: ' — ' | append: cx_type.description -%}
+  <span class="complexity" data-level="{{ cx_selected | escape }}" role="img" aria-label="{{ cx_label | escape }}" title="{{ cx_label | escape }}">{%- include complexity-shape.html level=cx_selected -%}</span>
+{%- endif -%}
