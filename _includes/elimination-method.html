@@ -1,0 +1,11 @@
+{%- capture em_selected -%}{%- include elimination-method-code.html candidate=include.candidate -%}{%- endcapture -%}
+{%- if em_selected != empty -%}
+  {%- assign em_type = site.data.elimination_method_types[em_selected] -%}
+  {%- case include.candidate.tier -%}
+    {%- when 'likely' -%}{%- assign em_prefix = 'Likely elimination evidence: ' -%}
+    {%- when 'possible' -%}{%- assign em_prefix = 'Possible elimination evidence: ' -%}
+    {%- else -%}{%- assign em_prefix = 'Elimination evidence: ' -%}
+  {%- endcase -%}
+  {%- assign em_label = em_prefix | append: em_type.description -%}
+  <span class="elimination-method" data-method="{{ em_selected | escape }}" role="img" aria-label="{{ em_label | escape }}" title="{{ em_label | escape }}">{{ em_type.icon }}</span>
+{%- endif -%}
