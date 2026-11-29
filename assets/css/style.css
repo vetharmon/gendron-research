@@ -301,3 +301,26 @@ footer{border-top:1px solid var(--edge);margin-top:70px;padding-top:28px;padding
 .complexity svg{width:20px;height:20px;fill:none;stroke:var(--accent-ink);stroke-width:2;stroke-linejoin:round}
 .complexity-legend-shape{width:18px;height:18px}
 .complexity-legend-shape svg{width:16px;height:16px}
+
+/* Mobile pass (Nov 2026): stacked register cards, roomier tap targets,
+   no sticky header eating the phone screen, no iOS focus zoom. */
+.filters .tier-checks label{min-height:32px}
+.filters .tier-checks input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent);flex-shrink:0}
+@media(max-width:760px){
+  .top{position:static}
+  .top,main,footer{padding-left:16px;padding-right:16px}
+  .panel{padding:20px}
+  .map-wide{height:300px}
+  .filters input[type=search],.filters select{font-size:16px}
+  .document-card,.evidence-notes h2,.searchlog,.outcome{scroll-margin-top:24px}
+  .table-scroll.cards{overflow-x:visible}
+  .table-scroll.cards table{min-width:0}
+  .table-scroll.cards thead{display:none}
+  .table-scroll.cards table,.table-scroll.cards tbody,.table-scroll.cards tr,.table-scroll.cards td{display:block;width:100%}
+  .table-scroll.cards tr{border:1px solid var(--edge);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+  .table-scroll.cards tr[hidden]{display:none}
+  .table-scroll.cards td{border-bottom:0;padding:0}
+  .table-scroll.cards td:nth-child(2),.table-scroll.cards td:nth-child(3){display:inline-block;width:auto;color:var(--muted);font-size:13.5px;margin-top:3px}
+  .table-scroll.cards td:nth-child(3)::before{content:" \00b7  "}
+  .table-scroll.cards td:nth-child(4){margin-top:10px}
+}
