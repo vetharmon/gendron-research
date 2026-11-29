@@ -1,6 +1,8 @@
 (() => {
   const q = document.getElementById("search"),
     t = [...document.querySelectorAll('input[name="tier"]')],
+    cx = [...document.querySelectorAll('input[name="complexity"]')],
+    mt = [...document.querySelectorAll('input[name="method"]')],
     f = document.getElementById("francois"),
     w = document.getElementById("window"),
     d = document.getElementById("dist"),
@@ -57,12 +59,16 @@
   }
   function update() {
     const tiers = new Set(t.filter((b) => b.checked).map((b) => b.value));
+    const cxs = new Set(cx.filter((b) => b.checked).map((b) => b.value));
+    const mts = new Set(mt.filter((b) => b.checked).map((b) => b.value));
     if (d && dout) dout.textContent = (d.disabled || +d.value >= +d.max) ? "all" : "\u2264 " + d.value + " km";
     const query = norm(q.value.trim());
     let n = 0;
     for (const tr of rows) {
       const show = (!query || tr.dataset.nsearch.includes(query)) &&
         tiers.has(tr.dataset.tier) &&
+        cxs.has(tr.dataset.complexity || "none") &&
+        mts.has(tr.dataset.eliminationMethod || "none") &&
         (!f.checked || tr.dataset.francois === "true") &&
         (!w.checked || inWin(tr)) &&
         (!d || d.disabled || +d.value >= +d.max || (tr.dataset.dist !== undefined && +tr.dataset.dist <= +d.value));
@@ -73,7 +79,7 @@
     empty.hidden = n !== 0;
     stats();
   }
-  [q, f, w, d, ...t].forEach((el) => { if (el) el.addEventListener("input", update); });
+  [q, f, w, d, ...t, ...cx, ...mt].forEach((el) => { if (el) el.addEventListener("input", update); });
   // Distance of each baptism place from Montréal, from the same coordinates
   // the maps use. Until the data arrives the slider stays disabled and
   // nothing is filtered by distance.
