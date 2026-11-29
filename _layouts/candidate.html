@@ -17,7 +17,7 @@ layout: default
   <h1>{{ page.title }}</h1>
   <p class="place">{{ page.place }}</p>
   <div class="case-actions">
-    <span class="status {{ page.tier }}">{{ page.status }}</span>
+    <span class="assessment-summary"><span class="status {{ page.tier }}">{{ page.status }}</span>{% include elimination-method.html candidate=page %}</span>
     {% if page.sources.size > 0 %}<a href="#documents">Documents and translations ↓</a>{% endif %}
   </div>
   <div class="case-grid">
