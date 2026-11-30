@@ -49,8 +49,8 @@ layout: default
       {% for section in content_sections offset: 1 %}{{ section }}{% endfor %}
     </section>
   {% endif %}
-  {% if page.search_log %}
-    <section class="panel searchlog" id="search-log"><h2>Search log</h2><ul class="searchlog-list">{% for s in page.search_log %}<li><strong>{{ s.resource }}</strong> — {{ s.outcome }}</li>{% endfor %}</ul></section>
+  {% if page.search_log and page.search_log.size > 0 %}
+    <section class="panel searchlog" id="search-log"><h2>Search log</h2><p>{{ page.search_log.size }} {% if page.search_log.size == 1 %}entry{% else %}entries{% endif %} — <a href="{{ page.url | relative_url }}research-log/">read the full search log →</a></p></section>
   {% endif %}
   <div class="candidate-context">
     <section class="panel map-panel"><h2>Record locations</h2><div id="cand-map" class="map" data-cid="{{ short_id }}" data-tier="{{ page.tier }}"></div></section>
