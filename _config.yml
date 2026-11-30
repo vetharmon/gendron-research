@@ -11,6 +11,9 @@ collections:
   families:
     output: true
     permalink: /families/:name/
+  candidate_logs:
+    output: true
+    permalink: /candidates/:name/research-log/
 exclude:
   - README.md
   - scripts

@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign cand_url = '/candidates/' | append: page.candidate | append: '/' %}
+{% assign cand = site.candidates | where: 'url', cand_url | first %}
+{% assign short_id = page.candidate | upcase %}
+<a class="back" href="{{ cand_url | relative_url }}">← {{ short_id }}{% if cand %} · {{ cand.title }}{% endif %}</a>
+<article class="case">
+  <div class="eyebrow">{{ short_id }} · Search log</div>
+  <h1>{% if cand %}{{ cand.title }}{% else %}{{ short_id }}{% endif %}</h1>
+  {% if cand %}<p class="place">{{ cand.place }}</p>{% endif %}
+  {% if cand and cand.search_log and cand.search_log.size > 0 %}
+    <section class="panel searchlog" id="search-log"><h2>Search log</h2><ul class="searchlog-list">{% for s in cand.search_log %}<li><strong>{{ s.resource }}</strong> — {{ s.outcome }}</li>{% endfor %}</ul></section>
+  {% else %}
+    <section class="panel searchlog" id="search-log"><h2>Search log</h2><p class="hint">No searches have been logged for this candidate yet.</p></section>
+  {% endif %}
+  <p><a href="{{ cand_url | relative_url }}">← Back to {{ short_id }}</a></p>
+</article>
