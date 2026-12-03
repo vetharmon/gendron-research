@@ -324,3 +324,11 @@ footer{border-top:1px solid var(--edge);margin-top:70px;padding-top:28px;padding
   .table-scroll.cards td:nth-child(3)::before{content:" \00b7  "}
   .table-scroll.cards td:nth-child(4){margin-top:10px}
 }
+
+/* Mobile: prose tables on candidate pages (e.g. C127's census exhibit
+   tables) scroll sideways inside their panel instead of inheriting the
+   680px minimum width and pushing the whole page off a phone screen. */
+@media(max-width:760px){
+  .prose table{display:block;width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}
+  .prose th,.prose td{padding:5px 9px}
+}
