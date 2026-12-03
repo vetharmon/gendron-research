@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03",
- "count": 771,
+ "count": 775,
  "entries": [
   {
    "date": "",
@@ -9252,6 +9252,54 @@
    "outcome": "The 17 February 1852 Saint-Clément marriage identifies Marguerite Gendron as the daughter of Jean Baptiste Gendron and the late Marguerite Gervais. The Jean Baptiste Gendron in the witness clause is expressly the bride’s father. The act supplies no later appearance for either brother.",
    "baptism": "1823-02-21",
    "place": "Beauharnois (St-Clément)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "C065",
+   "name": "Alexandre GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Louis Dury, will of Louis Gendron père, 27 April 1830, no. 420",
+   "action": "Read the testator’s identity and the bequest and maintenance clauses in images 1498–1501.",
+   "outcome": "Louis, widower of Marguerite Chenet dite Clermont and husband of Marguerite Gervais at Sainte-Anne, made Gervais his universal legatee. She was to support and educate the children of their marriage, the sons until majority and the daughters until marriage. The clause groups the children together and gives no individual proof of Alexandre’s survival.",
+   "baptism": "1820-06-22",
+   "place": "Ste-Anne-de-la-Pérade (Ste-Anne)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "C065",
+   "name": "Alexandre GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Louis Dury, division of land, 21 June 1831, no. 607",
+   "action": "Read the partition’s heading, parties and explanation of the widow’s title, images 2382–2384. Followed its citation back to will no. 420.",
+   "outcome": "Marguerite Gervais and the heirs of Louis Gendron’s first wife divided property. Marguerite represented Louis, her absent stepson. The four heirs are children of the first marriage. The list cannot establish whether Alexandre, son of Gervais, was living.",
+   "baptism": "1820-06-22",
+   "place": "Ste-Anne-de-la-Pérade (Ste-Anne)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "C120",
+   "name": "Louis GENDREAU",
+   "researcher": "ChatGPT",
+   "source": "Sorel, Saint-Pierre, Cyrille Gendreau and Marie Anne Viens, M47, 11 October 1842",
+   "action": "Read the handwritten marriage continuation at page 70 of the 1842 sequence and compared the relationship clause with the preceding witness wording.",
+   "outcome": "The continuation names Louis Gendreau. My reading is frère de l’époux, brother of the groom, Cyrille. This supports a Louis in Cyrille’s family. The difference between Beaucage/Bocage in that family and Pagé in C120’s baptism still prevents a secure identification. The 1842 date also precedes Franklin’s Missouri household.",
+   "baptism": "1823-05-29",
+   "place": "Berthierville (Ste-Geneviève-de-Berthier)",
+   "tier": "none"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "C211",
+   "name": "Pierre GENDRON",
+   "researcher": "ChatGPT",
+   "source": "Saint-Pie, burial of Marie Dussault, S50, 19 October 1873",
+   "action": "Read the original burial at page 32 of the 1873 Saint-Pie register.",
+   "outcome": "Marie Dussault was identified as the widow of Pierre Gendron and was reported to have died the day before the burial. The Pierre named in that relationship is her deceased husband. The entry supplies no appearance of their son Pierre.",
+   "baptism": "1827-10-01",
+   "place": "St-Hyacinthe (Notre-Dame-du-Rosaire)",
    "tier": "none"
   }
  ]
